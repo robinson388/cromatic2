@@ -1,0 +1,45 @@
+Cover letter — journal submission
+=================================
+
+Manuscript title:
+The Hubble Tension as a Channel Mismatch:
+Wavelength-Dependent Propagation and a Two-Axis Closure
+
+Author:
+Robinson Bueno Parra
+Independent Researcher
+ORCID / contact: (add if required by the journal)
+
+Dear Editor,
+
+Please find enclosed our manuscript arguing that the Planck–SH0ES Hubble
+offset can be reorganized as a channel mismatch H0(λ, β_env) arising from
+wavelength- and environment-dependent electromagnetic vacuum-response
+propagation, rather than as two incompatible expansion rates.
+
+The paper supplies:
+(1) a two-axis operational template with frozen closure numerics;
+(2) five physical foundations (Etherington/SALT3, covariant activation of
+    P_vac, α=1 vs α_obs≃2, BBN safety, θ* CMB split bridge);
+(3) shield figures (JWST G(λ), Pantheon+ Δμ, CMB residuals, mechanism flow);
+(4) full reproducibility via GitHub and Zenodo.
+
+Data and code availability
+--------------------------
+Zenodo DOI:  https://doi.org/10.5281/zenodo.21420473
+GitHub:      https://github.com/robinson388/cromatic2
+Release:     https://github.com/robinson388/cromatic2/releases/tag/v1.0
+Companion chromatic lensing:
+             https://github.com/robinson388/chromatic-lensing-pipeline
+Companion vacuum-response atlas:
+             https://github.com/robinson388/vacuum-response-atlas
+
+Suggested article type: Letter / Article (cosmology / gravitation),
+depending on journal scope.
+
+We confirm that the work is original, not under consideration elsewhere,
+and that all figures and scripts in the submission package are ours or
+properly cited from public data (Planck, Pantheon+, JWST filter tables).
+
+Sincerely,
+Robinson Bueno Parra

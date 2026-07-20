@@ -2,6 +2,10 @@
 
 Wavelength-dependent vacuum-response closure: the Hubble tension as a **channel mismatch** between CMB-inferred and local distance ladders (paper + scripts + figures).
 
+**DOI:** [10.5281/zenodo.21420473](https://doi.org/10.5281/zenodo.21420473)  
+**GitHub:** https://github.com/robinson388/cromatic2  
+**Release:** https://github.com/robinson388/cromatic2/releases/tag/v1.0
+
 ## Abstract (one line)
 
 Chromatic lensing and wavelength-dependent vacuum response close the \(H_0\) gap as a measurement-channel mismatch rather than a single achromatic constant.
