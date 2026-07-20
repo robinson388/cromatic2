@@ -1,0 +1,14 @@
+filter	instrument	lambda_eff_nm	notes
+F070W	JWST/NIRCam	704.0	STScI NIRCam pivot wavelength (jwst-docs); ~0.704 um
+F090W	JWST/NIRCam	902.0	STScI NIRCam pivot wavelength; ~0.902 um
+F115W	JWST/NIRCam	1154.0	STScI NIRCam pivot wavelength; ~1.154 um
+F150W	JWST/NIRCam	1501.0	STScI NIRCam pivot wavelength; ~1.501 um
+F200W	JWST/NIRCam	1989.0	STScI NIRCam pivot wavelength; ~1.989 um
+F277W	JWST/NIRCam	2762.0	STScI NIRCam pivot wavelength; ~2.762 um
+F356W	JWST/NIRCam	3568.0	STScI NIRCam pivot wavelength; ~3.568 um
+F444W	JWST/NIRCam	4408.0	STScI NIRCam pivot wavelength; ~4.408 um
+F390W	HST/WFC3-UVIS	392.4	SVO/STScI WFC3 UVIS1 pivot ~3923.7 A
+F814W	HST/WFC3-UVIS	802.4	SVO/STScI WFC3 UVIS1 pivot ~8024 A
+F160W	HST/WFC3-IR	1536.9	SVO/STScI WFC3 IR pivot ~15369 A
+SOUSA_UV	optical/UV ref	340.0	SOUSA-like UV continuum reference ~340 nm
+Cepheid_I	optical ref	800.0	Cepheid I-band context ~800 nm

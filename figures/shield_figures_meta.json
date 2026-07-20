@@ -1,0 +1,53 @@
+{
+  "script": "C:\\Users\\robin\\Downloads\\cromatic2c\\scripts\\plot_shield_figures.py",
+  "output_dir": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures",
+  "plik": "plik lite n=613 ell=[32,2492]",
+  "theory": "camb LCDM TT H0=67.4",
+  "naive_residual_peak": 0.08691402152915516,
+  "split_residual_rms": 7.204958005198414e-06,
+  "theory_ell_range": [
+    2.0,
+    2500.0
+  ],
+  "pantheon_json_keys": [
+    "phase_template",
+    "n_measurements",
+    "jwst_extra",
+    "by_survey",
+    "by_lambda_bins",
+    "residual",
+    "paired",
+    "paired_delta_h0",
+    "lenses"
+  ],
+  "paired_keys": [
+    "label",
+    "n_pairs",
+    "n_sn",
+    "spearman",
+    "null_permutation",
+    "weighted_regression",
+    "note"
+  ],
+  "pairs_source": "recomputed from Pantheon via h0_vs_wavelength.load_pantheon_rows",
+  "n_pairs": 133,
+  "spearman_p": 0.03811912445595333,
+  "spearman_rho": 0.18002901094484722,
+  "wls_slope": 0.00014341758768082798,
+  "wls_intercept": -0.010789502239316061,
+  "delta_mu_std": 0.0984759104886926,
+  "delta_lambda_std": 160.21561192070592,
+  "chi2_resid": 8.498870321659421,
+  "mechanism_stages": 5,
+  "paths": {
+    "cmb_tt_split_bridge": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures\\cmb_tt_split_bridge.png",
+    "pantheon_delta_mu_lambda": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures\\pantheon_delta_mu_lambda.png",
+    "mechanism_flow": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures\\mechanism_flow.png"
+  },
+  "file_sizes_bytes": {
+    "cmb_tt_split_bridge": 164816,
+    "pantheon_delta_mu_lambda": 104806,
+    "mechanism_flow": 69807
+  },
+  "success": true
+}

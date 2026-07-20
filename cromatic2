@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# cromatic2 / cromatic2c / cromatic2d
+#   cromatic2   -> compile only (PUBLISH=0)
+#   cromatic2c  -> compile + publish Downloads/cromatic2d.pdf
+#   cromatic2d  -> same as cromatic2c (alias)
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+
+# Normalize: which alias invoked us?
+SELF="$(basename "$0")"
+case "$SELF" in
+  cromatic2)  PUBLISH="${PUBLISH:-0}" ;;
+  cromatic2c|cromatic2d) PUBLISH="${PUBLISH:-1}" ;;
+  *) PUBLISH="${PUBLISH:-1}" ;;
+esac
+
+if [[ -d "/mnt/c/Users/robin/Downloads" ]]; then
+  OUT_PDF="/mnt/c/Users/robin/Downloads/cromatic2d.pdf"
+else
+  OUT_PDF="$(cd .. && pwd)/cromatic2d.pdf"
+fi
+
+echo "=== cromatic2: main.tex -> cromatic2d.pdf (PUBLISH=${PUBLISH}) ==="
+
+if [[ ! -f main.tex ]]; then
+  echo "FALTA: main.tex"
+  exit 1
+fi
+
+if ! command -v pdflatex >/dev/null 2>&1; then
+  echo "ERROR: pdflatex not found"
+  exit 1
+fi
+
+rm -f main.aux main.out main.toc main.log main.lof main.lot
+
+echo "=== pdflatex x3 (toc) ==="
+pdflatex -interaction=nonstopmode -halt-on-error main.tex >/tmp/cromatic2_build.log || {
+  echo "BUILD FAILED:"; tail -n 50 /tmp/cromatic2_build.log; exit 1
+}
+pdflatex -interaction=nonstopmode -halt-on-error main.tex >>/tmp/cromatic2_build.log || {
+  echo "BUILD FAILED:"; tail -n 50 /tmp/cromatic2_build.log; exit 1
+}
+pdflatex -interaction=nonstopmode -halt-on-error main.tex >>/tmp/cromatic2_build.log || {
+  echo "BUILD FAILED:"; tail -n 50 /tmp/cromatic2_build.log; exit 1
+}
+
+if [[ ! -f main.pdf ]]; then
+  echo "ERROR: main.pdf no generado"
+  exit 1
+fi
+
+# Local aliases (= main.pdf)
+cp -f main.pdf cromatic2d.pdf
+cp -f main.pdf cromatic2.pdf
+
+echo "OK -> ${ROOT}/main.pdf"
+echo "OK -> ${ROOT}/cromatic2d.pdf"
+echo "OK -> ${ROOT}/cromatic2.pdf"
+
+if [[ "$PUBLISH" == "1" ]]; then
+  cp -f main.pdf "$OUT_PDF"
+  # Also publish short aliases outside the folder
+  cp -f main.pdf "$(dirname "$OUT_PDF")/cromatic2.pdf"
+  echo ""
+  echo "Publicado fuera de la carpeta:"
+  echo "  $OUT_PDF"
+  echo "  $(dirname "$OUT_PDF")/cromatic2.pdf"
+  ls -lh main.pdf cromatic2d.pdf "$OUT_PDF" 2>/dev/null || true
+else
+  echo "(sin publicar; PUBLISH=0)"
+  ls -lh main.pdf cromatic2d.pdf
+fi

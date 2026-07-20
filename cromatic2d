@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Alias: same as cromatic2c (publish cromatic2d.pdf)
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+PUBLISH=1 exec bash "${ROOT}/cromatic2"

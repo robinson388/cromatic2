@@ -1,0 +1,13 @@
+﻿*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+main.pdf
+cromatic2.pdf
+cromatic2d.pdf
+.DS_Store
+__pycache__/
+_all.txt
+_lastpages.txt
+_mid.txt

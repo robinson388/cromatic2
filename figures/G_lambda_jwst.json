@@ -1,0 +1,137 @@
+{
+  "parameters": {
+    "lambda0_nm": 814.0,
+    "alpha": 1.0,
+    "A": 1.0,
+    "Bmax": 0.0767,
+    "H0_star": 67.4,
+    "beta_global": 0.08,
+    "beta_struct": 1.0,
+    "formula_G": "G(lambda)=1-exp(-A*(lambda/lambda0)^alpha)",
+    "formula_H0": "H0_obs=H0_star*[1+beta*Bmax*G]"
+  },
+  "plateau_G_gt_0.95_lambda_nm": 2446.4584483314197,
+  "filters": [
+    {
+      "filter": "F070W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 704.0,
+      "G": 0.5788915446695251,
+      "H0_beta_global": 67.63941009211942,
+      "H0_beta_struct": 70.39262615149269,
+      "notes": "STScI NIRCam pivot wavelength (jwst-docs); ~0.704 um"
+    },
+    {
+      "filter": "F090W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 902.0,
+      "G": 0.6698169588385701,
+      "H0_beta_global": 67.67701378832581,
+      "H0_beta_struct": 70.8626723540727,
+      "notes": "STScI NIRCam pivot wavelength; ~0.902 um"
+    },
+    {
+      "filter": "F115W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 1154.0,
+      "G": 0.7577270795170833,
+      "H0_beta_global": 67.7133704604584,
+      "H0_beta_struct": 71.31713075572993,
+      "notes": "STScI NIRCam pivot wavelength; ~1.154 um"
+    },
+    {
+      "filter": "F150W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 1501.0,
+      "G": 0.841813465463384,
+      "H0_beta_global": 67.74814576438321,
+      "H0_beta_struct": 71.75182205479021,
+      "notes": "STScI NIRCam pivot wavelength; ~1.501 um"
+    },
+    {
+      "filter": "F200W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 1989.0,
+      "G": 0.9131427179470224,
+      "H0_beta_global": 67.77764514654757,
+      "H0_beta_struct": 72.12056433184458,
+      "notes": "STScI NIRCam pivot wavelength; ~1.989 um"
+    },
+    {
+      "filter": "F277W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 2762.0,
+      "G": 0.9663963434862639,
+      "H0_beta_global": 67.79966905674878,
+      "H0_beta_struct": 72.39586320935973,
+      "notes": "STScI NIRCam pivot wavelength; ~2.762 um"
+    },
+    {
+      "filter": "F356W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 3568.0,
+      "G": 0.9875158118487074,
+      "H0_beta_global": 67.80840335924935,
+      "H0_beta_struct": 72.50504199061685,
+      "notes": "STScI NIRCam pivot wavelength; ~3.568 um"
+    },
+    {
+      "filter": "F444W",
+      "instrument": "JWST/NIRCam",
+      "lambda_eff_nm": 4408.0,
+      "G": 0.9955517006092762,
+      "H0_beta_global": 67.81172673283486,
+      "H0_beta_struct": 72.5465841604357,
+      "notes": "STScI NIRCam pivot wavelength; ~4.408 um"
+    },
+    {
+      "filter": "F390W",
+      "instrument": "HST/WFC3-UVIS",
+      "lambda_eff_nm": 392.4,
+      "G": 0.3824923871561171,
+      "H0_beta_global": 67.55818599958357,
+      "H0_beta_struct": 69.37732499479453,
+      "notes": "SVO/STScI WFC3 UVIS1 pivot ~3923.7 A"
+    },
+    {
+      "filter": "F814W",
+      "instrument": "HST/WFC3-UVIS",
+      "lambda_eff_nm": 802.4,
+      "G": 0.626840518266641,
+      "H0_beta_global": 67.65924017651366,
+      "H0_beta_struct": 70.64050220642088,
+      "notes": "SVO/STScI WFC3 UVIS1 pivot ~8024 A"
+    },
+    {
+      "filter": "F160W",
+      "instrument": "HST/WFC3-IR",
+      "lambda_eff_nm": 1536.9,
+      "G": 0.8486383901877755,
+      "H0_beta_global": 67.75096832393177,
+      "H0_beta_struct": 71.78710404914693,
+      "notes": "SVO/STScI WFC3 IR pivot ~15369 A"
+    },
+    {
+      "filter": "SOUSA_UV",
+      "instrument": "optical/UV ref",
+      "lambda_eff_nm": 340.0,
+      "G": 0.3414339227235843,
+      "H0_beta_global": 67.54120559825868,
+      "H0_beta_struct": 69.16506997823339,
+      "notes": "SOUSA-like UV continuum reference ~340 nm"
+    },
+    {
+      "filter": "Cepheid_I",
+      "instrument": "optical ref",
+      "lambda_eff_nm": 800.0,
+      "G": 0.625738670202638,
+      "H0_beta_global": 67.6587844891765,
+      "H0_beta_struct": 70.63480611470615,
+      "notes": "Cepheid I-band context ~800 nm"
+    }
+  ],
+  "figures": {
+    "G_lambda_jwst_png": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures\\G_lambda_jwst.png",
+    "H0_lambda_jwst_png": "C:\\Users\\robin\\Downloads\\cromatic2c\\figures\\H0_lambda_jwst.png"
+  }
+}
