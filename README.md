@@ -42,4 +42,6 @@ Build locally with the aliases above, or attach `cromatic2d.pdf` / `main.pdf` un
 
 ## Related
 
-Frozen GRAVEDAD3 closure numerics (when available under the same author): see the reproducibility section in `main.tex`.
+- **This paper (canonical):** https://github.com/robinson388/cromatic2
+- **Companion vacuum-response atlas:** https://github.com/robinson388/vacuum-response-atlas
+- Frozen GRAVEDAD3 closure scripts also live under local `gravedad3c/reproducibility/` (see reproducibility section in `main.tex`).
