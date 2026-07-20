@@ -8,6 +8,7 @@ The Hubble Tension as a Channel Mismatch: Wavelength-Dependent Propagation and a
 
 ## Creators
 - Bueno Parra, Robinson (Independent Researcher)
+  ORCID: https://orcid.org/0009-0009-7434-8468
 
 ## Description
 Manuscript, LaTeX source, figures, and plotting scripts for a channel-mismatch resolution of the Planck–SH0ES Hubble tension using wavelength- and environment-dependent vacuum-response propagation. Includes shield figures (JWST G(λ), Pantheon+ paired Δμ, CMB TT split-bridge residuals, mechanism flow) and reproducibility aliases.
