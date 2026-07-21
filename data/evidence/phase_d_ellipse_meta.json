@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-07-21T14:26:57Z",
+  "mean": {
+    "beta_struct": 1.9292756348190268,
+    "B_max": 0.07166378735630934
+  },
+  "sigma": {
+    "beta_struct": 0.9301091321774786,
+    "B_max": 0.03408331659135576
+  },
+  "corr": -0.7510692775404756,
+  "cov": [
+    [
+      0.8651029977599424,
+      -0.023809800397848017
+    ],
+    [
+      -0.023809800397848017,
+      0.0011616724698665867
+    ]
+  ],
+  "product_paper": 0.133458,
+  "product_mean": 0.13825919884537943,
+  "sources": {
+    "means_errs_cl": "phase_d_getdist_summary.json",
+    "correlation": "phase_d_posteriors.json"
+  },
+  "figure": "/mnt/c/Users/robin/Downloads/cromatic2c/figures/phase_d_beta_Bmax_ellipse.png"
+}

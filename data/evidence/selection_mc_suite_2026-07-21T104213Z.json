@@ -1,0 +1,176 @@
+{
+  "created_utc": "2026-07-21T10:42:13Z",
+  "pantheon_dat": "/mnt/c/Users/robin/Downloads/gravedad3c/reproducibility/data/Pantheon_plus_SH0ES.dat",
+  "seed": 42,
+  "n_boot": 10000,
+  "n_perm": 10000,
+  "n_null": 5000,
+  "baseline_pairs": {
+    "n_pairs": 133,
+    "n_sn": 87
+  },
+  "high_n": {
+    "permutation": {
+      "spearman_rho": 0.18002901094484722,
+      "spearman_p_analytic": 0.03811912445595333,
+      "permutation_p": 0.038696130386961305,
+      "n_perm": 10000,
+      "n_ge": 386
+    },
+    "cluster_bootstrap": {
+      "rho": {
+        "median": 0.17731568473043252,
+        "p16": 0.06683820767505466,
+        "p84": 0.2828799029156432,
+        "mean": 0.17425932359553586,
+        "std": 0.10878935294147528,
+        "n": 10000
+      },
+      "spearman_p": {
+        "median": 0.041293990791461024,
+        "p16": 0.0008669699887878942,
+        "p84": 0.40486096039840286,
+        "mean": 0.1678942286447689,
+        "std": 0.249355802922892,
+        "n": 10000
+      },
+      "n_pairs": {
+        "median": 133.0,
+        "p16": 125.0,
+        "p84": 141.0,
+        "mean": 133.0848,
+        "std": 8.114912751225363,
+        "n": 10000
+      },
+      "fraction_p_lt_0_05": 0.5249,
+      "fraction_rho_positive": 0.9373
+    }
+  },
+  "synthetic_noise_inflate": {
+    "1.00": {
+      "error_inflate_factor": 1.0,
+      "n_realizations": 1,
+      "n_pairs": 133,
+      "n_sn": 87,
+      "spearman_rho": 0.18002901094484722,
+      "spearman_p_analytic": 0.03811912445595333,
+      "permutation_p": 0.038696130386961305,
+      "rho": {
+        "median": 0.18002901094484722,
+        "p16": 0.18002901094484722,
+        "p84": 0.18002901094484722,
+        "mean": 0.18002901094484722,
+        "std": 0.0,
+        "n": 1
+      },
+      "fraction_p_lt_0_05": 1.0,
+      "fraction_rho_positive": 1.0
+    },
+    "1.10": {
+      "error_inflate_factor": 1.1,
+      "n_realizations": 200,
+      "n_pairs": 133,
+      "rho": {
+        "median": 0.09840431437679835,
+        "p16": 0.01762433686016127,
+        "p84": 0.18817966976807718,
+        "mean": 0.10027261327304109,
+        "std": 0.09081422129227718,
+        "n": 200
+      },
+      "spearman_p_analytic": {
+        "median": 0.24678902862386148,
+        "p16": 0.030074637480132307,
+        "p84": 0.6759932903863622,
+        "mean": 0.31818196412386657,
+        "std": 0.28678156099047114,
+        "n": 200
+      },
+      "permutation_p": {
+        "median": 0.24750499001996007,
+        "p16": 0.027944111776447105,
+        "p84": 0.6762475049900198,
+        "mean": 0.32090818363273454,
+        "std": 0.2865237610634093,
+        "n": 200
+      },
+      "fraction_p_lt_0_05": 0.225,
+      "fraction_rho_positive": 0.87,
+      "spearman_rho": 0.09840431437679835,
+      "spearman_p_analytic_median": 0.24678902862386148,
+      "permutation_p_median": 0.24750499001996007
+    },
+    "1.20": {
+      "error_inflate_factor": 1.2,
+      "n_realizations": 200,
+      "n_pairs": 133,
+      "rho": {
+        "median": 0.056437257690431286,
+        "p16": -0.043600965859223954,
+        "p84": 0.168680112194175,
+        "mean": 0.06325356250216081,
+        "std": 0.10125363974425758,
+        "n": 200
+      },
+      "spearman_p_analytic": {
+        "median": 0.3720451518319181,
+        "p16": 0.052275343234107666,
+        "p84": 0.7630077075245306,
+        "mean": 0.40449472199035336,
+        "std": 0.30572056788866986,
+        "n": 200
+      },
+      "permutation_p": {
+        "median": 0.3772455089820359,
+        "p16": 0.04958083832335329,
+        "p84": 0.7511377245508981,
+        "mean": 0.405938123752495,
+        "std": 0.3047751537952836,
+        "n": 200
+      },
+      "fraction_p_lt_0_05": 0.155,
+      "fraction_rho_positive": 0.705,
+      "spearman_rho": 0.056437257690431286,
+      "spearman_p_analytic_median": 0.3720451518319181,
+      "permutation_p_median": 0.3772455089820359
+    }
+  },
+  "type1_calibration": {
+    "permutation_exchangeability": {
+      "n_trials": 5000,
+      "false_positive_rate_p_lt_0_05": 0.0504,
+      "spearman_p": {
+        "median": 0.5045374446053115,
+        "p16": 0.1623920456014464,
+        "p84": 0.8354913183946775,
+        "mean": 0.5026172720556024,
+        "std": 0.2853496558780024,
+        "n": 5000
+      },
+      "expected_under_uniform": 0.05
+    },
+    "parametric_null_populations": {
+      "n_trials": 5000,
+      "false_positive_rate_p_lt_0_05": 0.0632,
+      "rate_abs_rho_ge_0_18": 0.0484,
+      "rho": {
+        "median": 9.447503053271091e-05,
+        "p16": -0.09095785648890928,
+        "p84": 0.09334201648364383,
+        "mean": 0.0005344386346067022,
+        "std": 0.0921076446330743,
+        "n": 5000
+      },
+      "spearman_p": {
+        "median": 0.4632656556855232,
+        "p16": 0.13896549841467976,
+        "p84": 0.8269766629111156,
+        "mean": 0.4780978362493423,
+        "std": 0.29076957214343635,
+        "n": 5000
+      },
+      "note": "\u0394\u03bc drawn N(0,\u03c3_pair) independent of \u0394\u03bb; CID cluster resampled"
+    }
+  },
+  "note": "Noise inflate: \u03bc \u2190 \u03bc + N(0, \u03c3\u221a(f\u00b2\u22121)) so photometric error is f\u00d7 larger. Type-I blocks calibrate false positives under \u03c1=0; they are not a claim of end-to-end SH0ES selection-function Monte Carlo."
+}

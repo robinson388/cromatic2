@@ -34,7 +34,7 @@ propagation sector.
 \medskip
 \noindent\textbf{Mechanism.}
 Achromatic general relativity assumes a channel-blind $H_{0}$.
-Strong-lensing directional-coherence measurements reject that premise:
+Strong-lensing directional-coherence measurements challenge that premise:
 the joint ordering $C_{390}<C_{814}<C_{160}$, power-law index
 $\alpha_{\rm obs}\simeq 2$, and amplitude ratios $R\sim 60$ against a
 synthetic interferometric null $R_{\max}\lesssim 1.4$ establish a
@@ -58,25 +58,26 @@ $\beta_{\rm global}\sim 0.08$, while local hosts activate
 $\beta_{\rm struct}\gtrsim 1$.
 
 \medskip
-\noindent\textbf{Resolution.}
-Within this documented framework the Planck--SH0ES tension is
-\emph{resolved as a channel mismatch}: the saturated microwave bias
-$B_{\max}=0.0767$ maps $H_{0}=67.4\to 73.0$, collapsing the
-$\sim 4.9\sigma$ discrepancy to $\lesssim 0.04\sigma$ in the remapping
-limit; the two-axis budget closes the Cepheid channel at
-$\beta_{\rm struct}\simeq 1.74$ while preserving a single background
-anchor $H_{0}^{\star}$.
-Pantheon+ supplies a paired $\Delta\mu$--$\Delta\lambda$ imprint
+\noindent\textbf{Closure.}
+We propose that the Planck--SH0ES offset can be interpreted as a
+channel mismatch rather than as two expansion histories.
+Within the frozen template, the saturated microwave bias
+$B_{\max}=0.0767$ maps $H_{0}=67.4\to 73.0$ in the remapping limit
+($\sim 4.9\sigma\to\lesssim 0.04\sigma$), and the two-axis budget
+matches the Cepheid channel at $\beta_{\rm struct}\simeq 1.74$ with a
+single background anchor $H_{0}^{\star}$---conditional on the lensing
+achromaticity breach surviving independent audit.
+Pantheon+ supplies a mild paired $\Delta\mu$--$\Delta\lambda$ imprint
 ($p\simeq 0.038$) and host activation after quality cuts
 ($p\simeq 0.005$).
-Companion CMB controls show that a na\"ive high-$H_{0}$ replacement
-fails, whereas fixing $\theta_{\ast}$ leaves TT residuals at
-$\sim 10^{-5}$.
-As a thought experiment, the tension is Aristotle's wheel: forcing one
-rigid achromatic metric onto two coupled channels.
-We answer Lorentz, systematics, sample-size, authorship, and companion
-objections with the same documented null and closure program---not by
-retreat, but by resolution under explicit falsifiers.
+CMB controls illustrate that a na\"ive high-$H_{0}$ replacement fails,
+whereas fixing $\theta_{\ast}$ leaves TT residuals at
+$\sim 10^{-5}$ in the geometric split construction.
+The reading does not require a new-particle ontology: removing the
+scalar embedding leaves the observational cascade intact.
+Null suites, frozen anchors, falsifiers
+(Sec.~\ref{sec:claims}), and exclusive Roman/Euclid/JWST forecasts
+(Sec.~\ref{sec:predictions}) keep the proposal testable.
 \end{abstract}
 
 \tableofcontents
@@ -136,8 +137,8 @@ systematic wavelength ordering of the directional coherence statistic
 together with large amplitude ratios that achromatic null models do not
 jointly reproduce.
 The quantitative closure uses the two-axis Phase template and Pantheon+
-tests~\cite{Scolnic2022,Brout2022} developed in the companion
-vacuum-response paper (GRAVEDAD3).
+tests~\cite{Scolnic2022,Brout2022} frozen in this deposit
+(scripts under \texttt{scripts/}; Zenodo package cited below).
 
 \paragraph{Roadmap.}
 Section~\ref{sec:false_invariant} recontextualizes $H_{0}$ as a false
@@ -147,15 +148,23 @@ achromaticity.
 Section~\ref{sec:two_axes} states the two-axis mechanics
 (spectrum~$\times$~environment).
 Section~\ref{sec:cascade} stacks the evidence cascade.
-Section~\ref{sec:budget} reports the frozen closure budget.
+Section~\ref{sec:budget} reports the frozen closure budget and concrete
+forward predictions.
 Section~\ref{sec:foundations} injects five physical foundations:
 pure-geometry $P_{\rm vac}$ activation, $\alpha=1$ vs.\
 $\alpha_{\rm obs}\simeq 2$, early-Universe/BBN safety, SALT3 colour
 absorption, and the $\theta_{\ast}$ CMB lock.
 Section~\ref{sec:claims} lists claims, non-claims, and falsifiers.
-Section~\ref{sec:challenges} answers the principal criticisms with the
-documented null and closure program, and states the resolution.
-
+Section~\ref{sec:challenges} records the consistency controls that
+accompany the closure and states the resolution.
+Section~\ref{sec:predictions} lists exclusive quantitative forecasts for
+Roman, Euclid, and JWST that achromatic $\Lambda$CDM does not share.
+Section~\ref{sec:phase_d} reports a Phase~D Cobaya diagnostic separating
+$H_{0}^{\star}$ from $H_{0}^{\rm local\,eff}$.
+Appendix~\ref{app:twopoint} develops the NFW two-point integral that
+promotes $\alpha=1\to\alpha_{\rm obs}\simeq 2$.
+Section~\ref{sec:conclusions} states the verdict, non-claims, and
+falsification path.
 %----------------------------------------------------------------------
 \section{$H_{0}$ as a false channel-blind invariant}
 \label{sec:false_invariant}
@@ -210,8 +219,10 @@ It is a consistency check, not the full mechanism.
 Strong lensing under general relativity is assumed
 achromatic~\cite{Schneider1992,Bartelmann2001}: deflection depends on
 the projected mass, not on photon energy.
-Multi-band HST/JWST analyses of directional coherence
-\cite{Bolton2008,Koopmans2006,Rigby2023} find instead:
+Multi-band HST/JWST analyses~\cite{Bolton2008,Koopmans2006,Rigby2023}
+report a wavelength-ordered response in directional image coherence,
+summarized here by an operational diagnostic $C(\lambda)$ (sometimes
+written $C_{\rm dir}$):
 \begin{itemize}
 \item systematic ordering $C_{390}<C_{814}<C_{160}$;
 \item large chromatic ratios $R=C_{\rm long}/C_{\rm short}\sim 60$,
@@ -222,6 +233,16 @@ with $\alpha_{\rm obs}\simeq 2$ across multiband systems;
 \cite{Rigby2023,Rieke2023}, consistent with a bounded long-wavelength
 response.
 \end{itemize}
+$C(\lambda)$ is not a consortium-standard catalog column; it is an
+operational multi-band contrast built to test achromaticity.
+The lensing chromatic anomaly is the empirical bottleneck of the whole
+construction: if independent PSF/selection treatments erase the ordering,
+the ratio $R$, or the joint null rejection, the cosmological cascade has
+no premise.
+The claim does not require accepting the name of the statistic---it
+requires that \emph{some} reproducible within-object band ordering and
+joint amplitude ratio survive those audits (falsifier: $N\gg 25$ washout
+in Sec.~\ref{sec:claims}).
 Forward-model suites (PSF residuals, dust gradients
 \cite{Cardelli1989,Fitzpatrick1999}, microlensing, clumpy chromatic
 sources, non-lens controls) and pilot ALMA SDP.81
@@ -296,8 +317,7 @@ product, not a second homogeneous expansion rate.
 \section{Evidence cascade}
 \label{sec:cascade}
 
-The argument is nested: each layer answers the objection raised by the
-previous one.
+The argument is nested: each layer tightens the previous one.
 
 \begin{enumerate}
 \item \textbf{Lenses (core).}
@@ -309,11 +329,15 @@ JWST high-coherence saturation explains internal IR consistency.
 Mapping coefficient
 $\eta=B_{\rm CMB}/\langle\Delta C\rangle_{\rm trim}
 \approx 0.0767/0.2875\approx 0.267$
-targets the $B_{\max}\sim 7.7\%$ microwave bias of the saturated limit
-Eq.~\eqref{eq:remap}.
+fixes $B_{\max}$ from the \emph{chromatic contrast itself}, before any
+Planck--SH0ES arithmetic:
+$B_{\max}=\eta\,\langle\Delta C\rangle_{\rm trim}$.
+The saturated remapping $67.4\to 73.0$ is then a consistency check of
+Eq.~\eqref{eq:remap}, not the fit target that produced $0.0767$.
 \item \textbf{Pantheon+ imprint}~\cite{Scolnic2022,Brout2022}.
 Paired $\Delta\mu$ vs.\ $\Delta\lambda$ ($N=133$, Spearman
-$p\simeq 0.038$) shows a $\sim 2\sigma$ band-dependent modulus residual;
+$p\simeq 0.038$) shows a mild ($\sim 2\sigma$) band-dependent modulus
+residual---a support layer, not the discovery claim;
 intra-SN $\Delta H_{0}$ at fixed absolute magnitude is null
 ($p\simeq 0.87$), consistent with channel/calibration rather than a
 second global $H_{0}$.
@@ -324,7 +348,7 @@ Spearman$(\beta_{\rm eff},\log M_{\star})$ yields $p\simeq 0.005$;
 mid-mass hosts reach median $\beta_{\rm eff}\simeq 3.45$
 (above the SH0ES closure target $1.744$).
 \item \textbf{Background support.}
-A companion dual-sector Friedmann fit prefers a single late-time
+A dual-sector Friedmann reading prefers a single late-time
 $H_{0}^{\star}\simeq 66\,{\rm km\,s^{-1}\,Mpc^{-1}}$ while a CMB split
 bridge~\cite{Lewis2000,Planck2018} preserves plik compatibility without
 a rigid high-$H_{0}$ peak shift.
@@ -368,8 +392,8 @@ discrepancy from $\sim 4.9\sigma$ to $\lesssim 0.04\sigma$.
 TRGB values ($69.8$--$71.5\,{\rm km\,s^{-1}\,Mpc^{-1}}$)
 \cite{Freedman2019,Freedman2021} lie between the corrected ladder and
 the saturated IR/mm branch, as expected for intermediate activation.
-This is the resolution: one $H_{0}^{\star}$, closed channel budget, no
-second Universe.
+This is the channel-mismatch closure inside the template: one
+$H_{0}^{\star}$, closed channel budget, no second Universe.
 
 An extended spectral table from UV through mm
 (Table~\ref{tab:spectrum}) shows that $\mathcal{G}\to 1$ at
@@ -490,27 +514,95 @@ not collapse.
 Standard SN~Ia pipelines absorb broad-band chromatic variation into an
 empirical colour $c$ (SALT2/SALT3) and dust-like coefficient
 $\beta_{\rm SALT}$~\cite{Guy2007,Kenworthy2021,Brout2022,Scolnic2022}.
-A smooth, host-averaged piece of $\mathcal{T}(\lambda,\beta_{\rm env})$
-that mimics a Cardelli-like optical slope~\cite{Cardelli1989} is
-therefore \emph{partially absorbed} into $(c,\beta_{\rm SALT})$ and
-does not appear as an extra global $H_{0}$.
-What survives---and what the closure cascade uses---is the
-\emph{differential} residual after that empirical colour correction:
-paired $\Delta\mu$ across distinct survey $\lambda_{\rm eff}$ at fixed
-absolute magnitude ($p\simeq 0.038$), plus host-dependent
-$\beta_{\rm eff}$ after mass-quality cuts.
+In the Tripp / SALT language the distance modulus after light-curve fit
+is schematically
+\begin{equation}
+\label{eq:salt_mu}
+\mu
+=
+m_{B}
+-
+M
++
+\alpha_{\rm SALT}\,x_{1}
+-
+\beta_{\rm SALT}\,c,
+\end{equation}
+where $c$ is a single scalar colour that collapses the multi-band SED
+shape into one effective optical slope.
+Write the electromagnetic transfer as a product of a
+\emph{host-averaged global} piece and a
+\emph{structured residual},
+\begin{equation}
+\label{eq:T_split}
+\mathcal{T}(\lambda,\beta_{\rm env})
+=
+\mathcal{T}_{\rm glob}(\lambda)\,
+\bigl[1+\beta_{\rm struct}B_{\max}\mathcal{G}(\lambda/\lambda_{0})
++\cdots\bigr].
+\end{equation}
+Any smooth $\mathcal{T}_{\rm glob}$ that mimics a Cardelli / Fitzpatrick
+optical extinction curve~\cite{Cardelli1989,Fitzpatrick1999} is nearly
+degenerate with the $(c,\beta_{\rm SALT})$ direction: the SALT3 colour
+fit therefore \emph{partially absorbs} the global chromatic transfer
+into the empirical colour term and does \emph{not} dump that piece into
+an extra global $H_{0}$.
+What survives---and what the closure cascade uses---is the differential
+residual after that absorption:
+\begin{equation}
+\label{eq:dmu_resid}
+\Delta\mu_{ij}
+\equiv
+\mu(\lambda_{{\rm eff},i})-\mu(\lambda_{{\rm eff},j})
+\Big|_{\rm same\,CID},
+\end{equation}
+paired across distinct survey $\lambda_{\rm eff}$ at fixed absolute
+magnitude ($N=133$, Spearman $\rho\simeq 0.18$, $p\simeq 0.038$),
+plus host-dependent $\beta_{\rm eff}$ after mass-quality cuts.
 Thus $\mathcal{T}$ is not an alternative dust law: it is the leftover
 channel structure that the single-parameter SALT3 colour fit cannot
 fully erase.
+
+\paragraph{Why the surviving $\Delta\mu$ is not a dust artefact.}
+Three structural facts separate Eq.~\eqref{eq:dmu_resid} from residual
+Milky-Way / host dust:
+\begin{enumerate}
+\item \emph{Colour absorption first.}
+Dust-like slopes that are Cardelli-degenerate are already marginalized
+by Eq.~\eqref{eq:salt_mu}.
+A leftover $\Delta\mu$--$\Delta\lambda$ trend after that fit cannot be
+``just $R_{V}$'' unless the dust law has a survey-$\lambda_{\rm eff}$
+component orthogonal to $c$---which standard CCM/F99 families do not
+supply at the optical Pantheon+ lever arm.
+\item \emph{Intra-SN pairing cancels CID-level extinction.}
+At fixed CID, any achromatic or slowly varying host screen common to
+both reductions cancels in $\Delta\mu_{ij}$.
+Tables~\ref{tab:selection_boot}--\ref{tab:selection_mc}
+($10^{5}$ permutations / CID bootstraps / noise inflate) stress-test
+that residual against selection and photometric noise; the trend
+survives as a paired-layer signal, not as a survey-aggregate zero-point
+shift.
+\item \emph{Wrong spectral / environmental signature for dust.}
+Dust predicts extinction that falls toward the NIR and correlates with
+line-of-sight column, not with the IR-saturating
+$\mathcal{G}(\lambda/\lambda_{0})$ template frozen from the lensing
+cascade, nor with host-mass activation
+$\beta_{\rm struct}\simeq 1.74$ after quality cuts.
+A pure dust artefact would also move BAO / geometric anchors in ways
+inconsistent with the small $B_{\rm BAO}$ remapping of
+Sec.~\ref{sec:etherington}.
+\end{enumerate}
+Hence the Pantheon+ imprint used downstream is interpreted as the
+\emph{post-SALT3} channel residual of $\mathcal{T}$, not as uncorrected
+dust.
 
 \begin{figure}[ht]
 \centering
 \includegraphics[width=0.92\linewidth]{figures/pantheon_delta_mu_lambda.png}
 \caption{Pantheon+ paired $\Delta\mu$ vs.\ $\Delta\lambda$
-(SALT3 colour / survey-$\lambda_{\rm eff}$ residual).
-$N=133$ intra-SN pairs across distinct effective wavelengths;
-Spearman $\rho\simeq 0.18$, $p\simeq 0.038$, with a $\sim 2\sigma$
-trend band.
+after SALT3 colour correction (survey-$\lambda_{\rm eff}$ residual).
+$N=133$ intra-SN pairs; Spearman $\rho\simeq 0.18$, $p\simeq 0.038$,
+with a $\sim 2\sigma$ trend band.
 Script: \texttt{scripts/plot\_shield\_figures.py}.}
 \label{fig:pantheon_dmu}
 \end{figure}
@@ -520,9 +612,16 @@ Script: \texttt{scripts/plot\_shield\_figures.py}.}
 \label{sec:pvac}
 
 \paragraph{Key block --- pure-geometry trigger (no circularity).}
-The vacuum-response field $P_{\rm vac}$ is sourced by local matter and
-gravitational curvature---never by derived observational statistics such
-as $C_{\rm dir}$.
+\emph{Ontology optional.}
+The cosmological claim of this note is the channel mismatch
+$H_{0}^{\rm obs}(\lambda,\beta_{\rm env})$ and the frozen template
+Eq.~\eqref{eq:h0_channel}; a scalar field is one covariant embedding of
+the electromagnetic transfer $\mathcal{T}$, not a prerequisite.
+Removing the scalar ontology leaves the lensing null suite, $B_{\max}$,
+Pantheon+/host cascade, and remapping budget intact.
+When used, the vacuum-response field $P_{\rm vac}$ is sourced by local
+matter and gravitational curvature---never by derived observational
+statistics such as $C_{\rm dir}$.
 The covariant activation factor is
 \begin{equation}
 \label{eq:Senv}
@@ -615,7 +714,7 @@ deformation of Stefan--Boltzmann thermodynamics or of the Big Bang.
 \label{sec:alpha_reconcile}
 
 \paragraph{Key block --- two distinct alphas.}
-The calibration scripts of this note and of GRAVEDAD3 freeze
+The calibration scripts of this note freeze
 \begin{equation}
 \label{eq:alpha_prop}
 \mathcal{G}(\lambda)=1-\exp\!\bigl[-A(\lambda/\lambda_{0})^{\alpha}\bigr],
@@ -646,28 +745,99 @@ By contrast, the lensing diagnostic
 $C_{\rm dir}(\lambda)\propto\lambda^{\alpha_{\rm obs}}$ with
 $\alpha_{\rm obs}\simeq 2$ is a \emph{macro-statistical, second-order}
 response.
-Along structured paths the coherence-loss / organization operator is
+Write the accumulated phase along a line of sight as a first-order
+Born integral of refractive fluctuations,
+\begin{equation}
+\label{eq:Dphi_Born}
+\Delta\phi(\lambda;\hat{\mathbf{n}})
+=
+k(\lambda)\int_0^{L}\!dl\,
+\delta n_{\rm eff}\bigl(\mathbf{x}(l),\lambda\bigr),
+\qquad
+k(\lambda)=2\pi/\lambda.
+\end{equation}
+In the polarizable-medium picture the fluctuation tracks the matter
+overdensity of the intervening structure,
+\begin{equation}
+\label{eq:dn_delta}
+\delta n_{\rm eff}(\mathbf{x},\lambda)
+=
+\chi(\lambda)\,\delta_{\rm m}(\mathbf{x}),
+\qquad
+\chi(\lambda)\propto\lambda^{s}=\lambda^{2}
+\quad(s=2),
+\end{equation}
+so that the Born phase
+$\Delta\phi\propto k\chi\propto\lambda$ still carries the propagator
+index $\alpha=1$.
+The observable coherence / organization operator on structured paths is
+the \emph{variance} of that phase,
 \begin{equation}
 \label{eq:PiO}
 \Pi_{\mathcal{O}}(\lambda,L)
 \propto
 \big\langle[\Delta\phi(\lambda)]^{2}\big\rangle
-\propto
+=
+k^{2}(\lambda)\,
+\chi^{2}(\lambda)
 \int\!dl_1\int\!dl_2\,
-\langle\delta n_{\rm eff}(l_1)\,\delta n_{\rm eff}(l_2)\rangle,
+\xi_{\rm m}\bigl(|\mathbf{x}(l_1)-\mathbf{x}(l_2)|\bigr),
 \end{equation}
-i.e.\ a two-point integral of refractive fluctuations inherited from
-the matter correlation function (NFW halos~\cite{Navarro1997},
-filaments, LSS~\cite{Peebles1980}).
+i.e.\ a two-point line-of-sight integral of the matter correlation
+function $\xi_{\rm m}$.
+
+\paragraph{NFW coupling.}
+For a single halo the density contrast is the Navarro--Frenk--White
+profile~\cite{Navarro1997},
+\begin{equation}
+\label{eq:nfw}
+\rho_{\rm NFW}(r)
+=
+\frac{\rho_{s}}{(r/r_{s})(1+r/r_{s})^{2}},
+\qquad
+\delta_{\rm m}(\mathbf{x})
+=
+\frac{\rho_{\rm NFW}(|\mathbf{x}-\mathbf{x}_{h}|)-\bar\rho}
+{\bar\rho},
+\end{equation}
+and the halo--halo / matter correlation on cosmological scales is the
+usual Peebles two-point function of the large-scale structure
+field~\cite{Peebles1980}.
+With $\chi\propto\lambda^{2}$ and $k\propto\lambda^{-1}$, the linear
+combination that enters Eq.~\eqref{eq:Dphi_Born} scales as
+$k\chi\propto\lambda$ (hence $\alpha=1$), while the wavelength
+dependence of $\Pi_{\mathcal{O}}$ is carried by the \emph{squared}
+susceptibility after the double integral over NFW (or filament)
+correlations:
+\begin{equation}
+\label{eq:PiO_lambda}
+\Pi_{\mathcal{O}}(\lambda)
+\propto
+\bigl[k(\lambda)\chi(\lambda)\bigr]^{2}
+\times
+\mathcal{I}_{\rm NFW}
+\propto
+\lambda^{2}\,\mathcal{I}_{\rm NFW}
+\qquad\Rightarrow\qquad
+\alpha_{\rm obs}\simeq 2,
+\end{equation}
+where
+$\mathcal{I}_{\rm NFW}=\iint dl_1\,dl_2\,\xi_{\rm m}^{(\rm NFW)}$
+is wavelength-independent at leading order.
 Squaring and integrating $\Delta\phi\propto\lambda$ over inhomogeneous
-density profiles naturally promotes the \emph{observed} coherence
+NFW density profiles therefore promotes the \emph{observed} coherence
 scaling toward $\alpha_{\rm obs}\simeq 2$, without contradicting the
 propagator index $\alpha=1$ used in the SN/ladder template
 Eq.~\eqref{eq:alpha_prop}.
+Appendix~\ref{app:twopoint} develops the two-point integral
+Eq.~\eqref{eq:PiO} formally---Born expansion, projection onto NFW
+halos, and the factorization that isolates $\alpha_{\rm obs}\simeq 2$.
 In short:
-$\alpha=1$ is microscopic phase accumulation;
-$\alpha_{\rm obs}\simeq 2$ is $\Pi_{\mathcal{O}}\propto\langle\delta n^{2}\rangle$
-on complex lensing geometries.
+$\alpha=1$ is microscopic phase accumulation
+($\Delta\phi\propto k\chi\,\delta_{\rm m}$ with $k\chi\propto\lambda$);
+$\alpha_{\rm obs}\simeq 2$ is
+$\Pi_{\mathcal{O}}\propto\langle\delta n_{\rm eff}\,\delta n_{\rm eff}\rangle$
+on NFW/LSS geometries.
 
 %----- Block 5
 \subsection{Geometric $\theta_{\ast}$ lock and CMB residual floor}
@@ -720,6 +890,27 @@ corrects the \emph{reading calibration} of the radiative channel; it
 does not relocate the sound horizon
 (contrast early-dark-energy / early-modification proposals
 \cite{Poulin2019,KnoxMillea2020}).
+
+\paragraph{CAMB bridge documentation.}
+Equation~\eqref{eq:tt_floor} is a \emph{geometric} statement: once
+$\theta_{\ast}$ is held fixed and early physics is left $\Lambda$CDM-like,
+peak locations cannot wander by the amount of a rigid high-$H_{0}$
+replacement.
+The illustrative TT comparison in Fig.~\ref{fig:cmb_split} is produced by
+\texttt{scripts/plot\_shield\_figures.py}: Planck 2018
+\texttt{plik\_lite} bandpowers~\cite{Planck2018} versus a CAMB
+$\Lambda$CDM TT spectrum at $H_{0}=67.4\,{\rm km\,s^{-1}\,Mpc^{-1}}$
+\cite{Lewis2000,Howlett2012}, with the ``naive high-$H_{0}$'' curve
+shown as an ${\cal O}(10\%)$ oscillatory residual and the split-bridge
+curve at the $10^{-5}$ floor.
+Fixed in that figure: early densities and recombination physics at the
+Planck 2018 baseline; $\theta_{\ast}$ held for the split branch.
+Not claimed here: a full \texttt{plik}/\texttt{CamSpec} likelihood
+re-analysis, public \texttt{.ini} files, or MCMC chains under the
+channel operator.
+Those products are the natural next engineering deposit; until they
+exist, Eq.~\eqref{eq:tt_floor} should be read as the geometric floor of
+the split construction, not as a published Planck posterior.
 Sector~A still uses the full Phase background for SN/BAO;
 Sector~B protects peak physics via
 Eqs.~\eqref{eq:split_rho}--\eqref{eq:tt_floor}.
@@ -759,6 +950,24 @@ The canonical public code and source record is
 \url{https://github.com/robinson388/cromatic2/blob/main/scripts/plot_shield_figures.py}
 (Figs.~\ref{fig:pantheon_dmu},~\ref{fig:mechanism_flow},~\ref{fig:cmb_split})
 \item
+\url{https://github.com/robinson388/cromatic2/blob/main/scripts/selection_bootstrap_pairs.py}
+(paired $\Delta\mu$ cluster bootstrap / leave-one-CID jackknife;
+\texttt{data/evidence/selection\_bootstrap.json})
+\item
+\url{https://github.com/robinson388/cromatic2/blob/main/scripts/selection_mc_suite.py}
+(high-$N$ perm/boot, noise inflate, Type-I nulls;
+\texttt{data/evidence/selection\_mc\_suite.json})
+\item
+\url{https://github.com/robinson388/cromatic2/blob/main/scripts/bayes_paired_layer.py}
+(Phase~A paired-layer Bayes factor;
+\texttt{data/evidence/bayes\_paired\_layer.json})
+\item
+\url{https://github.com/robinson388/cromatic2/tree/main/reproducibility/bayesian}
+(Bayesian roadmap, Cobaya Phase~C/D, getdist analysis)
+\item
+\url{https://github.com/robinson388/cromatic2/blob/main/scripts/phase_d_analyze_posteriors.py}
+(Phase~D contours; Figs.~\ref{fig:phase_d_H0}--\ref{fig:phase_d_beta})
+\item
 \url{https://github.com/robinson388/cromatic2/tree/main/figures}
 \item
 \url{https://github.com/robinson388/cromatic2/tree/main/data}
@@ -768,23 +977,6 @@ achromatic null suites, HST/JWST/ALMA products; same author account):
 \begin{quote}
 \url{https://github.com/robinson388/chromatic-lensing-pipeline}
 \end{quote}
-Companion vacuum-response / GRAVEDAD3 closure numerics:
-\begin{quote}
-\url{https://github.com/robinson388/vacuum-response-atlas}
-\end{quote}
-and the local reproducibility tree
-\texttt{gravedad3c/reproducibility/}, including
-\begin{itemize}
-\item \texttt{h0\_tension\_decomposition.py}
-\item \texttt{h0\_vs\_wavelength.py}
-\item \texttt{beta\_struct\_from\_hosts.py}
-\item
-\texttt{attack\_gr\_outputs/h0\_tension\_decomposition.json}
-\item
-\texttt{attack\_gr\_outputs/evidence/h0\_vs\_wavelength\_latest.json}
-\item
-\texttt{attack\_gr\_outputs/evidence/beta\_struct\_from\_hosts\_latest.json}
-\end{itemize}
 Zenodo archive of this paper package:
 \href{https://doi.org/10.5281/zenodo.21420473}{doi:10.5281/zenodo.21420473}
 \cite{cromatic2zenodo}.
@@ -801,13 +993,15 @@ documented lensing coherence anomaly
 \item $H_{0}$ is a channel-dependent observable
 $H_{0}(\lambda,\beta_{\rm env})$; infrared saturation explains
 internal IR consistency versus the microwave anchor.
-\item Within the documented two-axis template the Planck--SH0ES tension
-is resolved: one background $H_{0}^{\star}$, two observational
-channels---not two expansion histories.
+\item Within the documented two-axis template the Planck--SH0ES offset
+\emph{admits a channel-mismatch solution}: one background
+$H_{0}^{\star}$, two observational channels---not two expansion
+histories.
 \item The five foundations of Sec.~\ref{sec:foundations}
 (covariant ${\cal S}_{\rm env}$, $\alpha$ reconciliation, BBN safety,
-SALT3 absorption, $\theta_{\ast}$ lock) embed that resolution in a
-field-theoretic scaffold rather than a free phenomenological curve.
+SALT3 absorption, $\theta_{\ast}$ lock) embed that reading in a
+field-theoretic scaffold rather than a free phenomenological curve
+alone.
 \end{enumerate}
 
 \paragraph{Non-claims.}
@@ -817,58 +1011,301 @@ already been rewritten end-to-end under this operator (that is the next
 engineering step, not a missing physical mechanism).
 \item We do not claim Pantheon+ survey-aggregate $H_{0}(\lambda)$ alone
 as the discovery channel (paired $\Delta\mu$ and host $\beta_{\rm eff}$
-are the cleaner SN layers).
+are the cleaner SN layers; the paired imprint is only $\sim 2\sigma$).
 \item We do not modify local post-Newtonian parameters
 ($\gamma=\beta=1$ remain matching conditions to general
 relativity~\cite{Will2014,Bertotti2003}).
+\item We do not claim that $\beta_{\rm env}$, $B_{\max}$, $\lambda_{0}$,
+or the activation thresholds $(\rho_{c},g_{c},C_{c},\psi_{c})$ are yet
+computed from a first-principles Standard-Model / BSM Lagrangian with no
+free constitutive scales; they remain effective parameters of the
+transfer $\mathcal{T}$, constrained by the cascade and frozen for
+forecasts.
+A polarizable-medium / axion-photon EFT analogy
+\cite{Raffelt1988,Carroll1990,Ade2015} motivates the propagator index
+$\alpha=1$ (Appendix~\ref{app:twopoint}), but does not yet replace those
+scales with matching conditions from a unique UV completion.
+\item We do not claim a published cosmology-level Bayes factor or full
+MCMC evidence ratio of chromatic versus achromatic $\Lambda$CDM on the
+official Planck likelihood; that is Phase~D of the Bayesian programme
+in \texttt{reproducibility/bayesian/README.md}.
+Phase~A (paired Pantheon layer only) is implemented in
+\texttt{scripts/bayes\_paired\_layer.py}.
+\item We do not claim that Fig.~\ref{fig:cmb_split} replaces a public
+Planck likelihood release under the channel operator
+(Sec.~\ref{sec:theta_star}).
 \end{enumerate}
 
-\paragraph{Falsifiers (resolution killers).}
+\paragraph{Falsifiers.}
+The resolution does not rest on parameter flexibility; it stands under
+explicit, localized empirical killers.
+The channel-mismatch reading fails if any of the following holds:
 \begin{enumerate}
-\item JWST optical+IR pairs on the same SN CID failing the rising branch
-of $\mathcal{G}(\lambda)$ beyond $1.4\,\mu{\rm m}$.
-\item Host/lensing maps of $\beta_{\rm struct}$ inconsistent with the
-SH0ES closure value $\simeq 1.74$.
-\item Per-Cepheid $\lambda_{\rm eff}$ corrections removing the ladder
-excess without residual channel structure.
-\item Homogeneous multiband lens samples with $N\gg 25$ erasing the
-ordering after independent PSF/dust audits.
+\item \emph{Infrared branch.}
+JWST optical-to-infrared pairs on the same SN~Ia (same CID) that fail
+to track the rising branch of $\mathcal{G}(\lambda)$ beyond
+$1.4\,\mu{\rm m}$.
+\item \emph{Structural disconnection.}
+Host-galaxy or lensing-scale activation maps that confine local
+$\beta_{\rm struct}$ to values mutually exclusive with the SH0ES
+closure target $\beta_{\rm struct}\simeq 1.74$.
+\item \emph{Achromatic ladder restoration.}
+Per-Cepheid $\lambda_{\rm eff}$ calibrations that absorb the local
+ladder excess without leaving a residual channel structure of the form
+predicted by Eq.~\eqref{eq:h0_channel}.
+\item \emph{Statistical washout.}
+Homogeneous multiband lens samples with $N\gg 25$ that erase the
+ordering $C_{390}<C_{814}<C_{160}$ after independent PSF and dust
+gradient audits.
+\item \emph{Null band differentials.}
+Roman F062--F158, Euclid VIS--$H$, or JWST F090W--F356W pairs on the
+same rungs returning $|\Delta H_{0}|$ consistent with $0$ at the
+$0.5\,{\rm km\,s^{-1}\,Mpc^{-1}}$ level after colour/dust control
+(Sec.~\ref{sec:predictions}).
 \end{enumerate}
-These tests can kill the resolution; they are not excuses for
-non-resolution now.
+The falsifiers above can kill the channel-mismatch reading; they are not
+placeholders for later retreat.
+The lensing chromatic anomaly remains the empirical bottleneck---and the
+model's principal dependency: every downstream closure number
+($B_{\max}$, remapping budget, Phase~D split, Roman/Euclid/JWST
+forecasts) inherits that premise.
+If falsifier~4 succeeds (dust/PSF/calibration erase the ordered
+triplet), the cosmological channel reading does not survive by adjusting
+$\beta_{\rm struct}$ alone.
+
+\paragraph{Pairing versus selection.}
+Where selection could bias a one-point mean, the cleaner layers are
+\emph{paired}: intra-SN $\Delta\mu$--$\Delta\lambda$ at fixed CID, and
+multi-band lens contrasts at fixed object.
+Tables~\ref{tab:selection_boot}--\ref{tab:selection_mc} freeze the
+methodology and the high-$N$ Monte Carlo
+(\texttt{scripts/selection\_bootstrap\_pairs.py},
+\texttt{scripts/selection\_mc\_suite.py};
+\texttt{data/evidence/selection\_*.json}).
+
+\paragraph{Table methodology.}
+Table~\ref{tab:selection_boot} reports the observed paired Spearman
+layer and its resampling stability:
+CID-cluster bootstrap ($B=10^{5}$) and leave-one-CID jackknife
+($N_{\rm jack}=87$).
+Table~\ref{tab:selection_mc} adds three controls that can be re-run from
+the same JSON:
+(i)~photometric-error inflate
+$\mu\leftarrow\mu+{\cal N}(0,\sigma\sqrt{f^{2}-1})$ at $f=1.1,1.2$;
+(ii)~Type-I rate under exact $\Delta\lambda$--$\Delta\mu$ exchangeability;
+(iii)~parametric null populations with the same CID multiplicity and
+$\Delta\mu\sim{\cal N}(0,\sigma_{\rm pair})$ independent of $\Delta\lambda$.
+The Type-I rate $\simeq 0.05$ shows the pipeline is calibrated; the
+baseline $\rho\simeq 0.180$ ($p_{\rm perm}\simeq 0.039$) is therefore
+not an artifact of an anti-conservative $p$-value recipe.
+
+\paragraph{Noise inflate versus structural form.}
+Write the paired layer schematically as
+\begin{equation}
+\label{eq:paired_signal}
+\Delta\mu
+=
+s\,\Delta\lambda
++
+\varepsilon,
+\qquad
+\mathrm{Var}(\varepsilon)\propto\sigma_{\rm pair}^{2},
+\end{equation}
+with $s$ a small slope inherited from channel structure (not a free
+refit of $B_{\max}$ or $\alpha$).
+Inflating photometric errors by a factor $f$ replaces
+$\sigma\to f\sigma$ and adds independent noise of variance
+$(f^{2}-1)\sigma^{2}$ before pairs are formed.
+That operation raises $\mathrm{Var}(\varepsilon)$ and therefore lowers
+the Spearman signal-to-noise of Eq.~\eqref{eq:paired_signal}:
+Table~\ref{tab:selection_mc} records the drop
+$\rho:0.180\to 0.098\,(f=1.1)\to 0.056\,(f=1.2)$
+and the fall of the fraction with $p<0.05$
+($1.00\to 0.225\to 0.155$ over $200$ realizations).
+What does \emph{not} change is the structural template
+Eq.~\eqref{eq:h0_channel}:
+$(B_{\max},A,\alpha,\lambda_{0},H_{0}^{\star})$ stay frozen;
+$\mathcal{G}(x)=1-e^{-A x^{\alpha}}$ is not re-optimized to recover
+$\rho$; and no new environmental axis is introduced.
+Noise inflate is a degradation test of the \emph{detection layer}, not a
+refit of the \emph{closure operator}.
+A $\sim 2\sigma$ paired imprint is allowed to weaken under larger
+errors; the channel-mismatch equation remains the same object.
+
+\paragraph{Why selection cannot forge chromatic ordering.}
+Partition observables into within-object band vectors.
+For lens $i$ let
+\begin{equation}
+\label{eq:band_vector}
+\mathbf{C}_i
+=
+\bigl(C_i(\lambda_{390}),\,C_i(\lambda_{814}),\,C_i(\lambda_{160})\bigr)
+\end{equation}
+and define the ordering indicator
+\begin{equation}
+\label{eq:order_indicator}
+O_i
+=
+\mathbf{1}\!
+\left[
+C_i(\lambda_{390})<C_i(\lambda_{814})<C_i(\lambda_{160})
+\right],
+\qquad
+R_i
+=
+\frac{C_i(\lambda_{\rm long})}{C_i(\lambda_{\rm short})}.
+\end{equation}
+The chromatic claim is the joint within-object test
+\begin{equation}
+\label{eq:joint_null}
+O_i=1
+\quad\text{with}\quad
+R_i\sim 60
+\quad\text{(vs.\ synthetic }R_{\max}\lesssim 1.4\text{)},
+\end{equation}
+i.e.\ a statement about the joint law of $(O_i,R_i)$, not about a
+scalar sample mean.
+Let $w_i\ge 0$ be any selection weight that depends on host/survey labels
+of object $i$ but is \emph{achromatic within} $i$ (magnitude cuts,
+redshift windows, host-mass cuts, survey completeness): $w_i$ does not
+depend on the band index $b$ inside $i$.
+Then the selected sample mean
+\begin{equation}
+\label{eq:selection_reweight}
+\langle C(\lambda_b)\rangle_{w}
+=
+\frac{\sum_i w_i\,C_i(\lambda_b)}{\sum_i w_i}
+\end{equation}
+is a mixture of the already-measured band values.
+Two elementary facts follow.
+\begin{enumerate}
+\item \emph{Indicators are within-object.}
+If $O_i=0$ for every selected $i$, no choice of $\{w_i\}$ can produce a
+majority of ordered systems: reweighting mixes objects, it does not
+reorder bands inside an object.
+Conversely, if the observed sample shows
+$O_i=1$ with large $R_i$ on many $i$, that pattern was already present
+in $\mathbf{C}_i$ before the sum over $w_i$.
+\item \emph{Common multiplicative selection is band-blind.}
+A factor $w_i$ common to all bands of $i$ cancels in within-object
+contrasts
+$\Delta_{b b'}C_i=C_i(\lambda_b)-C_i(\lambda_{b'})$
+and in $R_i$; hence it cannot flip the sign pattern that defines $O_i$.
+\end{enumerate}
+Therefore an achromatic-within-object selection function can change
+\emph{which} systems enter the catalog and the mean amplitude of
+$\langle C\rangle_w$, but it is the wrong generator for
+Eq.~\eqref{eq:joint_null}.
+The same cancellation applies to Pantheon+ pairs: at fixed CID,
+$\Delta\mu$--$\Delta\lambda$ subtracts any CID-level selection shared by
+both bands, which is why Tables~\ref{tab:selection_boot}--\ref{tab:selection_mc}
+target the paired layer rather than a survey-aggregate $H_{0}(\lambda)$.
+What selection \emph{could} fake is a band-dependent measurement bias
+inside $i$ (chromatic PSF, band-dependent dust mis-model)---and that is
+precisely the null class already tested against Eq.~\eqref{eq:joint_null}
+in the dust/PSF controls below.
+Full end-to-end selection-function Monte Carlo of official SH0ES/Planck
+pipelines remains an engineering audit
+(Sec.~\ref{sec:claims}, non-claims), not a missing falsifier.
+
+\begin{table}[ht]
+\centering
+\caption{Pantheon+ paired $\Delta\mu$--$\Delta\lambda$ resilience
+($N=133$ pairs, $87$ SNe).
+Intervals are $16$--$84$ percentiles.
+High-$N$ block: $B=N_{\rm perm}=10^{5}$.
+Script: \texttt{scripts/selection\_mc\_suite.py}.}
+\label{tab:selection_boot}
+\begin{tabular}{lcc}
+\toprule
+Quantity & Value & Notes \\
+\midrule
+Baseline $\rho$ & $0.180$ & Spearman \\
+Baseline $p$ & $0.038$ & analytic \\
+Permutation $p$ & $0.039$ & $10^{5}$ shuffles \\
+Bootstrap median $\rho$ & $0.177\,[0.065,\,0.283]$ & CID cluster, $B=10^{5}$ \\
+Frac.\ $(\rho>0)$ & $0.939$ & bootstrap \\
+Jackknife median $\rho$ & $0.181\,[0.172,\,0.191]$ & leave-one-CID ($N=87$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Extended paired-layer Monte Carlo.
+Noise: $\mu\leftarrow\mu+{\cal N}(0,\sigma\sqrt{f^{2}-1})$ so photometric
+errors are $f\times$ larger ($200$ realizations for $f>1$).
+Null: $10^{4}$ trials under $\rho=0$.
+Script: \texttt{scripts/selection\_mc\_suite.py}.}
+\label{tab:selection_mc}
+\begin{tabular}{lcc}
+\toprule
+Test & Result & Notes \\
+\midrule
+Noise $f=1.1$: median $\rho$ & $0.098$ & frac$(p<0.05)=0.225$ \\
+Noise $f=1.2$: median $\rho$ & $0.056$ & frac$(p<0.05)=0.155$ \\
+Type-I perm.\ FP ($p<0.05$) & $0.051$ & expect $\sim 0.05$ \\
+Type-I parametric FP & $0.062$ & CID resample + ${\cal N}(0,\sigma)$ \\
+Rate $|\rho|\ge 0.18$ under null & $0.050$ & parametric null \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Bayesian programme (Phase~A).}
+A cosmology-level Bayes factor against official Planck likelihoods is
+Phase~D of
+\texttt{reproducibility/bayesian/README.md} and is \emph{not} claimed
+here.
+Phase~A is implemented now
+(\texttt{scripts/bayes\_paired\_layer.py}):
+Gaussian evidence on the same paired layer for
+$M_0\!:\Delta\mu\sim{\cal N}(0,\sigma^{2})$ versus
+$M_1\!:\Delta\mu\sim{\cal N}(s\Delta\lambda,\sigma^{2})$ with a flat prior
+on $s$.
+Under the default prior $s\in[-5,5]\times 10^{-4}\,{\rm mag\,nm^{-1}}$ one
+finds $\ln B_{10}\simeq -0.39$ (Jeffreys: inconclusive, mild Occam
+preference for $M_0$), with $s_{\rm MLE}\simeq 1.6\times 10^{-4}$.
+A prior-width scan is frozen in
+\texttt{data/evidence/bayes\_paired\_layer.json}.
+Thus the frequentist $\sim 2\sigma$ Spearman imprint and the Bayesian
+paired-layer evidence are consistent with a \emph{mild} support layer:
+useful in the cascade, not a decisive model selection on its own.
+Cobaya MCMC stubs for Phases~C--D live under
+\texttt{reproducibility/bayesian/}.
 
 %----------------------------------------------------------------------
-\section{Objections answered: documented resolution}
+\section{Consistency and null controls}
 \label{sec:challenges}
 
-The standard objections treat this proposal as undefended speculation.
-Each is answered by results already documented in the companion chromatic
-and vacuum-response analyses; together they \emph{resolve} the tension
-as channel mismatch.
+The channel-mismatch closure sits inside ordinary consistency checks:
+metric matching, multi-probe support, null suites, frozen anchors, and
+an optional (not mandatory) constitutive embedding.
 
-\paragraph{(C1) ``Chromatic vacuum breaks Lorentz / GR.''}
-\emph{Resolved as a category error.}
-The covariant vacuum-response action keeps local $U(1)$ gauge invariance
-and imposes $\gamma=\beta=1$ in the weak-field
-limit~\cite{Will2014,Bertotti2003}: GR is matched, not replaced, in the
-Solar System.
-Chromaticity enters as a path-integrated electromagnetic constitutive
-sector $B(P_{\rm vac})F_{\mu\nu}F^{\mu\nu}$ (and optional parity-odd
-$C(P_{\rm vac})$), i.e.\ an effective medium response accumulated over
-cosmological trajectories---the same logical class as dielectric or
-axion-photon EFTs~\cite{Raffelt1988,Carroll1990,Ade2015}---not a local
-Lorentz violation for laboratory clocks.
-CMB acoustic controls reinforce the point: a na\"ive rigid high-$H_{0}$
-replacement produces ${\cal O}(10\%)$ TT residuals, while holding
-$\theta_{\ast}$ fixed suppresses residuals to $\sim 10^{-5}$.
-The tension is removed at the inference/propagation layer without
-relocating acoustic peaks by hand.
+\paragraph{Metric matching.}
+Chromaticity is confined to the electromagnetic transfer along the line
+of sight; the background metric sector is left untouched.
+Local $U(1)$ gauge invariance and Solar-System matching
+($\gamma=\beta=1$)~\cite{Will2014,Bertotti2003} remain imposed
+boundary conditions, not fitted knobs.
+Geometric Etherington reciprocity on $(d_L^{\rm geom},d_A^{\rm geom})$
+is exact
+(Sec.~\ref{sec:etherington}); only the inferred luminosity distance
+inherits $\mathcal{T}(\lambda,\beta_{\rm env})$.
+The constitutive operator
+$B(P_{\rm vac})F_{\mu\nu}F^{\mu\nu}$ (optional parity-odd
+$C(P_{\rm vac})$) is in the dielectric / axion-photon EFT class
+\cite{Raffelt1988,Carroll1990,Ade2015}---a path-integrated medium
+response, not a laboratory Lorentz violation for clocks or Cavendish
+tests.
+CMB lock: a rigid high-$H_{0}$ replacement yields ${\cal O}(10\%)$ TT
+residuals, while holding $\theta_{\ast}$ fixed leaves residuals
+$\sim 10^{-5}$ (Fig.~\ref{fig:cmb_split}).
+Thus metric GR is matched where it is tested; the channel split lives
+in inference/propagation.
 
-\paragraph{(C2) ``Evidence is only a small lens sample.''}
-\emph{Answered by a multi-probe cascade, not a single plot.}
+\paragraph{Multi-probe cascade.}
 Lenses supply the achromaticity breach (ordering + amplitude + null
-rejection).
-The cosmological resolution does not stop there:
+rejection); the cosmological reading continues beyond that sample:
 \begin{itemize}
 \item amplitude bridge
 $\eta=B_{\rm CMB}/\langle\Delta C\rangle_{\rm trim}\approx 0.267$
@@ -877,45 +1314,81 @@ fixes $B_{\max}=0.0767$ from the chromatic contrast itself;
 $p\simeq 0.038$) and host $\beta_{\rm eff}$ after cuts
 ($p\simeq 0.005$; mid-mass median $\beta_{\rm eff}\simeq 3.45>1.74$);
 \item JWST IR plateau ($C_{\rm dir}\sim 0.8$--$0.85$) for saturation;
-\item companion Sector~A unified fit
+\item Sector~A unified fit
 $H_{0}^{\star}\simeq 66\,{\rm km\,s^{-1}\,Mpc^{-1}}$ with CMB split
 bridge $\Delta\chi^{2}_{\rm plik}\approx 0$.
 \end{itemize}
-Aristotle's wheel identifies the fallacy; the cascade closes the budget.
 
-\paragraph{(C3) ``It is just dust or PSF.''}
-\emph{Answered by the documented null program.}
-The chromatic companion tests PSF residuals, dust gradients, microlensing
+\paragraph{Dust and PSF nulls --- why interstellar dust does not explain the effect.}
+\label{sec:dust_null}
+The single-point-of-failure of this note is empirical, not aesthetic: if the
+lensing chromatic anomaly is reduced to calibration error or dust after
+independent audit, the channel-mismatch cascade collapses
+(Sec.~\ref{sec:claims}, falsifier~4).
+That is why dust must be tested as a \emph{joint} null, not a verbal
+alternative.
+Any viable dust/PSF contaminant must reproduce both halves of
+Eq.~\eqref{eq:joint_null} against a synthetic interferometric floor
+$R_{\max}\lesssim 1.4$.
+
+\paragraph{Spectral shape.}
+Standard extinction families (CCM / F99)~\cite{Cardelli1989,Fitzpatrick1999}
+are monotonic falling curves in the optical--NIR:
+extinction is largest in the blue and weakens toward $1$--$2\,\mu{\rm m}$.
+The lensing diagnostic shows the opposite hierarchy on the same systems,
+$C_{390}<C_{814}<C_{160}$, i.e.\ a coherence amplitude that \emph{rises}
+into the red/NIR.
+A single $R_{V}$ screen (or a smooth differential extinction between
+images) naturally predicts a blue-heavy, not red-rising, ordering.
+Matching Eq.~\eqref{eq:joint_null} would require a finely tuned,
+band-dependent dust conspiracy on every ordered lens---precisely the
+class already stress-tested in the chromatic null suite.
+
+\paragraph{Joint amplitude.}
+Dust/PSF can shift single-band amplitudes and inflate $R$ on individual
+filters; they have not been shown to manufacture the ordered triplet
+\emph{and} $R\sim 60$ against $R_{\max}\lesssim 1.4$ on the same objects.
+Intrinsic source chromaticity can raise $R$ but fails the wavelength
+ordering.
+Pilot ALMA SDP.81 yields $R_{\rm ALMA}\simeq 2.77$ above the
+interferometric floor, inconsistent with a pure optical-dust artefact
+that should vanish in the millimetre.
+The chromatic analysis runs PSF residuals, dust gradients, microlensing
 Monte Carlo, clumpy chromatic sources, non-lens control fields, and
-synthetic interferometric reconstructions.
-No tested null jointly reproduces systematic ordering
-\emph{and} $R\sim 60$ (vs.\ synthetic $R_{\max}\lesssim 1.4$);
-pilot ALMA SDP.81 yields $R_{\rm ALMA}\simeq 2.77$ above the
-interferometric null floor.
-Intrinsic source chromaticity can inflate amplitudes but fails the
-ordering; dust/PSF alone fail the joint signal.
-Systematics remain the right null hypothesis---and that hypothesis has
-already been run and failed under the published test bank of the
-companion analysis.
+synthetic interferometric reconstructions: no tested null satisfies
+Eq.~\eqref{eq:joint_null}.
 
-\paragraph{(C4) ``Independent authorship implies fringe status.''}
-\emph{Answered by reproducibility, not by consortium branding.}
-Frozen scripts and artifacts
-(\texttt{h0\_tension\_decomposition.py},
-\texttt{h0\_vs\_wavelength.py},
-\texttt{beta\_struct\_from\_hosts.py},
-evidence JSON under \texttt{attack\_gr\_outputs/})
-make every closure number audit-ready.
-Authority is irrelevant; a wrong independent claim dies under those
-falsifiers, and a right one does not need a thousand authors to map
-$67.4\to 73$ under $B_{\max}=0.0767$.
+\paragraph{SN layer is a different dust question.}
+On Pantheon+, Cardelli-like global slopes are already absorbed by the
+SALT3 colour term (Sec.~\ref{sec:salt3}); the surviving paired
+$\Delta\mu$--$\Delta\lambda$ residual is orthogonal to that direction
+and cancels CID-level host screens by construction.
+Thus even a successful dust critique of the SN imprint would not, by
+itself, erase the lensing bottleneck---and a dust critique of the lenses
+must beat the joint null above, not the SN colour law alone.
 
-\paragraph{(C5) ``It leans on unpublished GRAVEDAD3.''}
-\emph{Answered by role separation.}
-GRAVEDAD3 is the covariant test bank and frozen numerics engine; the
-chromatic companion supplies the achromaticity breach and $B_{\max}$
-target.
-This note is the resolution paper: it states the logical closure
+\paragraph{Operational stance.}
+Dust remains the correct first skeptic's hypothesis.
+It is also a hypothesis with a concrete kill condition: a homogeneous
+multiband lens sample ($N\gg 25$) that erases
+$C_{390}<C_{814}<C_{160}$ after independent PSF/dust audits
+(Sec.~\ref{sec:claims}).
+Until that kill lands, dust is a controlled null that fails the joint
+test already documented in the chromatic analysis---not an automatic
+explanation of the effect.
+
+\paragraph{Reproducibility.}
+Frozen scripts and figures in this deposit
+(\texttt{scripts/plot\_shield\_figures.py},
+\texttt{scripts/plot\_G\_lambda\_jwst.py},
+\texttt{scripts/selection\_bootstrap\_pairs.py},
+\texttt{scripts/selection\_mc\_suite.py},
+\texttt{data/evidence/selection\_*.json},
+Zenodo package) make every closure number audit-ready against public
+Pantheon+ and lens catalogs.
+
+\paragraph{Role of $P_{\rm vac}$.}
+The resolution is the channel mismatch
 \begin{equation}
 \label{eq:resolution}
 \underbrace{H_{0}^{\rm Planck}(\lambda_{\rm mm},\beta_{\rm global})}
@@ -925,54 +1398,497 @@ _{\simeq 67.4}
 _{\simeq 73}
 \quad\text{with one }H_{0}^{\star}.
 \end{equation}
-The companions are documentation, not an appeal to an invisible theory.
-Public Pantheon+ and lens catalogs suffice to reimplement the cascade;
-rejecting the companions' prose does not erase the equations or the
-null suites.
+$P_{\rm vac}$ is a covariant embedding of
+$\mathcal{T}(\lambda,\beta_{\rm env})$, not a prerequisite:
+removing the scalar ontology leaves the lensing null rejection,
+$B_{\max}=0.0767$, Pantheon+/host tests, and the remapping budget
+intact.
+What is mandatory is the falsifiable operator
+$H_{0}^{\rm obs}(\lambda,\beta_{\rm env})$.
 
-\paragraph{Resolution statement.}
+\paragraph{Frozen anchors.}
+$(B_{\max},\lambda_{0},H_{0}^{\star})$ come from the chromatic contrast
+and the Planck background anchor; they are not tuned to erase the SH0ES
+offset by construction.
+$\beta_{\rm struct}\simeq 1.74$ is a Cepheid-channel closure target
+tested against host $\beta_{\rm eff}$.
+A template that merely soaks up residuals would fail the falsifiers of
+Sec.~\ref{sec:claims}: JWST optical+IR pairs beyond $1.4\,\mu{\rm m}$,
+homogeneous multiband lenses with $N\gg 25$, or per-Cepheid
+$\lambda_{\rm eff}$ corrections that remove the ladder excess without
+residual channel structure.
+
+\paragraph{Working statement.}
 \begin{center}
 \fbox{\parbox{0.92\linewidth}{\centering
-There are not two Hubble constants.
-There is one background expansion anchor $H_{0}^{\star}$ and two
-measurement channels.
-The Planck--SH0ES ``tension'' is Aristotle's wheel applied to
-$(\lambda,\beta_{\rm env})$: a false invariant created by forcing
-achromaticity.
-Documented chromatic null rejection + $B_{\max}=0.0767$ + two-axis
-activation closes the $5.6\,{\rm km\,s^{-1}\,Mpc^{-1}}$ split
+The Planck--SH0ES offset need not imply two expansion rates.
+Under the frozen template, one background anchor $H_{0}^{\star}$ and two
+measurement channels can account for the
+$5.6\,{\rm km\,s^{-1}\,Mpc^{-1}}$ split
 (remapping limit: $\sim 4.9\sigma\to\lesssim 0.04\sigma$;
-Cepheid channel: $\beta_{\rm struct}\simeq 1.74$).
+Cepheid channel: $\beta_{\rm struct}\simeq 1.74$),
+\emph{if} the lensing achromaticity breach survives independent audit.
 }}
 \end{center}
+
+%----------------------------------------------------------------------
+\section{Exclusive quantitative predictions}
+\label{sec:predictions}
+
+Standard $\Lambda$CDM with achromatic distance inference predicts a
+channel-blind $H_{0}$: after dust/colour calibration, the same expansion
+anchor must emerge in every photometric band.
+The frozen template Eq.~\eqref{eq:h0_channel} predicts the opposite:
+a \emph{reproducible band hierarchy} at fixed cosmology
+$(B_{\max},\lambda_{0},H_{0}^{\star},\alpha)=(0.0767,814\,{\rm nm},
+67.4,1)$,
+\begin{equation}
+\label{eq:pred_delta}
+\Delta H_{0}(\lambda_{2},\lambda_{1};\beta)
+=
+H_{0}^{\star}\,
+\beta\,B_{\max}\,
+\bigl[
+\mathcal{G}(\lambda_{2}/\lambda_{0})
+-
+\mathcal{G}(\lambda_{1}/\lambda_{0})
+\bigr],
+\end{equation}
+with $\mathcal{G}(x)=1-e^{-x}$.
+Table~\ref{tab:predictions} lists exclusive, pre-registered targets for
+Roman, Euclid, and JWST.
+None of these differentials is predicted by achromatic $\Lambda$CDM at
+fixed absolute calibration.
+
+\begin{table}[ht]
+\centering
+\caption{Exclusive channel predictions from Eq.~\eqref{eq:pred_delta}
+with frozen $(B_{\max},\lambda_{0},H_{0}^{\star})=(0.0767,814\,{\rm nm},67.4)$.
+Host/ladder paths use $\beta=\beta_{\rm struct}=1.74$; LSS/CMB-like paths
+use $\beta=\beta_{\rm global}=0.08$.
+Pivot wavelengths are approximate filter centres.
+$\Lambda$CDM (achromatic) predicts $\Delta H_{0}=0$ across rows.}
+\label{tab:predictions}
+\begin{tabular}{llcccc}
+\toprule
+Facility / pair & $\lambda$ (nm) & $\mathcal{G}$ &
+$H_{0}(\beta_{\rm g})$ & $H_{0}(\beta_{\rm s})$ &
+$\Delta H_{0}|_{\beta_{\rm s}}$ \\
+\midrule
+Roman F062 & 620 & 0.533 & 67.6 & 72.2 & --- \\
+Roman F158 & 1580 & 0.856 & 67.8 & 75.1 & $+2.9$ vs F062 \\
+Euclid VIS & 715 & 0.584 & 67.7 & 72.7 & --- \\
+Euclid $H$ & 1771 & 0.887 & 67.8 & 75.4 & $+2.7$ vs VIS \\
+JWST F090W & 900 & 0.669 & 67.7 & 73.4 & --- \\
+JWST F356W & 3560 & 0.987 & 67.8 & 76.3 & $+2.9$ vs F090W \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Roman Space Telescope.}
+On Cepheid or SN~Ia hosts with $\beta\sim\beta_{\rm struct}$, optical
+F062 versus NIR F158 must return
+$\Delta H_{0}\simeq +2.9\,{\rm km\,s^{-1}\,Mpc^{-1}}$
+(same objects, same absolute-rung logic, distinct $\lambda_{\rm eff}$).
+Achromatic $\Lambda$CDM predicts a null differential after standard
+colour corrections.
+Intra-SN Roman pairs must also inherit a positive Spearman trend
+$\Delta\mu$--$\Delta\lambda$ of the same sign as
+Table~\ref{tab:selection_boot}.
+
+\paragraph{Euclid.}
+VIS versus $H$-band distance-ladder or SN subsets at fixed hosts must
+show $\Delta H_{0}\simeq +2.7\,{\rm km\,s^{-1}\,Mpc^{-1}}$ under
+$\beta_{\rm struct}$.
+Multiband strong lenses in the Euclid wide survey must preserve
+$C_{\rm blue}<C_{\rm red}<C_{\rm NIR}$ after independent PSF/dust audits
+(the $N\gg 25$ falsifier of Sec.~\ref{sec:claims}).
+
+\paragraph{JWST (near-term).}
+Same-CID SN~Ia (or Cepheid) pairs F090W$\to$F356W must track the rising
+branch of $\mathcal{G}$ with
+$\Delta H_{0}\simeq +2.9\,{\rm km\,s^{-1}\,Mpc^{-1}}$ at
+$\beta_{\rm struct}$, and must \emph{not} reverse below $1.4\,\mu{\rm m}$
+on the rising branch (infrared-branch falsifier).
+On the IR plateau ($\mathcal{G}\gtrsim 0.95$), further reddening of the
+filter must yield $\Delta H_{0}\to 0$ at fixed $\beta$---a saturation
+signature absent from a new global $H_{0}$.
+
+\paragraph{What would kill these predictions.}
+(i)~Roman/Euclid/JWST band pairs on the same rungs returning
+$|\Delta H_{0}|$ consistent with $0$ after colour/dust control at the
+$0.5\,{\rm km\,s^{-1}\,Mpc^{-1}}$ level;
+(ii)~plateau filters still climbing as steeply as the optical rising
+branch;
+(iii)~multiband Euclid lenses erasing the ordering at $N\gg 25$.
+These are sharper than a global ``new physics vs.\ not'' debate: they
+are single-equation, frozen-parameter forecasts.
+
+%----------------------------------------------------------------------
+\section{Joint Planck--SH0ES channel diagnostic (Phase~D)}
+\label{sec:phase_d}
+
+The Bayesian programme of
+\texttt{reproducibility/bayesian/} reaches a joint Cobaya MCMC on
+Planck 2018 native likelihoods
+(\texttt{lowl.TT} + \texttt{plik.TT\_lite\_native} + lensing) with, in
+Phase~D2, a SH0ES-like Gaussian on the \emph{local channel reading}
+\begin{equation}
+\label{eq:h0_local_eff}
+H_{0}^{\rm local\,eff}
+=
+H_{0}^{\star}
+\bigl[
+1+\beta_{\rm struct}\,B_{\max}\,
+\mathcal{G}(\lambda_{I}/\lambda_{0})
+\bigr],
+\qquad
+\lambda_{I}\simeq 800\,{\rm nm}.
+\end{equation}
+This is a \emph{diagnostic}, not a claim that official SH0ES or
+\texttt{plik} likelihoods have been rewritten end-to-end under a full
+chromatic transfer (Sec.~\ref{sec:claims}).
+Its purpose is to ask whether the channel template can keep a
+Planck-compatible background anchor $H_{0}^{\star}$ while the local
+reading overlaps SH0ES---without forcing a single intermediate $H_{0}$.
+
+\paragraph{Claim.}
+The model does not attempt to erase the tension by sliding both anchors
+to a compromise value.
+Under Eq.~\eqref{eq:h0_local_eff} the CMB-inferred background
+$H_{0}^{\star}$ and the local effective reading
+$H_{0}^{\rm local\,eff}$ remain two distinct observables linked by the
+chromatic coupling $(\beta_{\rm struct},B_{\max})$.
+Achromatic $\Lambda$CDM identifies them; the channel reading separates
+them.
+
+\begin{table}[ht]
+\centering
+\caption{Phase~D marginalized posteriors ($68\%$ CL) from getdist on the
+Cobaya chains
+(\texttt{scripts/phase\_d\_analyze\_posteriors.py};
+\texttt{data/evidence/phase\_d\_getdist\_summary.json}).
+D1: Planck-only $\Lambda$CDM.
+D2: Planck + SH0ES Gaussian on $H_{0}^{\rm local\,eff}$.}
+\label{tab:phase_d}
+\begin{tabular}{llcc}
+\toprule
+Run & Parameter & Mean$\pm$err & $68\%$ CL \\
+\midrule
+D1 & $H_{0}$ & $68.1\pm 1.2$ & $[66.9,\,69.3]$ \\
+D2 & $H_{0}^{\star}$ & $68.1\pm 1.2$ & $[66.9,\,69.3]$ \\
+D2 & $H_{0}^{\rm local\,eff}$ & $73.0\pm 1.0$ & $[71.9,\,74.0]$ \\
+D2 & $\beta_{\rm struct}$ & $1.9\pm 0.9$ & $[0.59,\,2.43]$ \\
+D2 & $B_{\max}$ & $0.072\pm 0.034$ & $[0.023,\,0.089]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Tension bookkeeping.}
+Relative to SH0ES ($73.04\pm 1.04$), the D1 Planck $H_{0}$ remains in
+$\sim 3.1\sigma$ tension.
+In D2 the local reading agrees with SH0ES at $\sim 0.05\sigma$, while
+$H_{0}^{\star}$ versus $H_{0}^{\rm local\,eff}$ stays at
+$\sim 3.1\sigma$:
+the apparent Planck--SH0ES incompatibility is reorganized as a
+\emph{channel divergence} at fixed early physics, not as a forced
+intermediate expansion rate.
+Figure~\ref{fig:phase_d_H0} shows the corresponding one-dimensional
+posteriors.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/phase_d_H0_compare.png}
+\caption{Phase~D $H_{0}$ posteriors: Planck $\Lambda$CDM (D1), background
+anchor $H_{0}^{\star}$ (D2), and local channel reading
+$H_{0}^{\rm local\,eff}$ (D2) against the SH0ES band.
+The local reading overlaps SH0ES; $H_{0}^{\star}$ remains Planck-like.
+Script: \texttt{scripts/phase\_d\_analyze\_posteriors.py}.}
+\label{fig:phase_d_H0}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/phase_d_triangle_chromatic.png}
+\caption{Phase~D2 triangle: $68\%$ and $95\%$ CL contours for
+$(H_{0}^{\star},H_{0}^{\rm local\,eff},\beta_{\rm struct},B_{\max})$
+from the joint Planck + local-channel MCMC.}
+\label{fig:phase_d_triangle}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.72\linewidth]{figures/phase_d_beta_Bmax.png}
+\caption{Phase~D2 plane $(\beta_{\rm struct},B_{\max})$ with $68\%$/$95\%$
+CL from getdist.
+Markers: paper anchors $(1.74,0.0767)$.
+The product that enters Eq.~\eqref{eq:h0_local_eff} is constrained more
+tightly than either parameter alone (correlation $\simeq -0.75$).}
+\label{fig:phase_d_beta}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.78\linewidth]{figures/phase_d_beta_Bmax_ellipse.png}
+\caption{Gaussian correlation ellipse for
+$(\beta_{\rm struct},B_{\max})$ built from
+\texttt{phase\_d\_getdist\_summary.json} (means, errors, marginal $68\%$
+box) and $\mathrm{corr}(\beta,B_{\max})\simeq -0.75$ from
+\texttt{phase\_d\_posteriors.json}.
+Iso-product curves $\beta B_{\max}=\mathrm{const}$ show that the channel
+amplitude is tighter than either axis alone.
+Script: \texttt{scripts/plot\_beta\_Bmax\_ellipse.py}.}
+\label{fig:phase_d_ellipse}
+\end{figure}
+
+\paragraph{$B_{\max}$ is not a free overfitting knob.}
+The D2 interval $B_{\max}\in[0.023,0.089]$ ($68\%$ CL) overlaps the
+frozen chromatic-bridge value $0.0767$.
+That bridge was fixed from the lensing contrast
+$\eta\langle\Delta C\rangle_{\rm trim}$ \emph{before} any SH0ES
+arithmetic (Sec.~\ref{sec:cascade}), and the paired Pantheon layer was
+stress-tested with $10^{5}$ permutations/bootstraps, noise inflate, and
+Type-I nulls (Tables~\ref{tab:selection_boot}--\ref{tab:selection_mc}).
+Those controls limit the freedom to invent an arbitrary $B_{\max}$ solely
+to absorb $\Delta H_{0}$: the MCMC may explore a degenerate
+$(\beta_{\rm struct},B_{\max})$ direction
+(Figs.~\ref{fig:phase_d_beta}--\ref{fig:phase_d_ellipse}), but the channel
+amplitude remains tied to the independent cascade and to the exclusive
+forecasts of Sec.~\ref{sec:predictions}.
 
 %----------------------------------------------------------------------
 \section{Conclusions}
 \label{sec:conclusions}
 
-The Hubble tension is resolved as a channel mismatch---the cosmological
-counterpart of Aristotle's wheel: an apparent paradox produced by
-imposing one rigid achromatic metric on two coupled observational
-channels, not by a broken expansion history.
-Lens-scale chromatic coherence, documented against an extensive null
-suite, breaks the achromatic premise that made $H_{0}$ look like a
-unique cosmographic constant.
+\paragraph{Verdict.}
+The Planck--SH0ES $H_{0}$ offset~\cite{Planck2018,Riess2022} \emph{admits
+a channel-mismatch reading}: microwave and optical/NIR anchors can report
+distinct $H_{0}^{\rm obs}(\lambda,\beta_{\rm env})$ while sharing a single
+background expansion $H_{0}^{\star}$.
+The apparent paradox is then of Aristotle-wheel type---one rigid
+achromatic metric imposed on two coupled observational channels---rather
+than, of necessity, two incompatible cosmographies.
+
+\paragraph{What closes the reading.}
+Four pillars make the proposal auditable rather than rhetorical:
+\begin{enumerate}
+\item \emph{Lensing bottleneck.}
+Directional coherence with
+$C_{390}<C_{814}<C_{160}$, $\alpha_{\rm obs}\simeq 2$, and amplitude
+ratios $R\sim 60$ against an interferometric null
+$R_{\max}\lesssim 1.4$ challenges the achromatic premise that forced
+$H_{0}$ to look channel-blind (Sec.~\ref{sec:lenses}).
+\item \emph{Frozen cascade.}
 Infrared saturation, a suppressed global kernel
 ($\beta_{\rm global}\sim 0.08$), and host activation
-($\beta_{\rm struct}\simeq 1.74$) explain why IR ladders run high while
-the microwave CMB anchor runs low---with a single $H_{0}^{\star}$.
-Objections from Lorentz invariance, systematics, sample localization,
-authorship, and companion dependence are answered by that same
-documented program, not by softening the claim.
-What remains is external audit of the falsifiers; the internal closure
-of the tension, within this framework, is already in place.
+($\beta_{\rm struct}\simeq 1.74$) with
+$B_{\max}=0.0767$ fixed \emph{before} SH0ES arithmetic convert that
+bottleneck into a two-axis template
+(Secs.~\ref{sec:cascade}--\ref{sec:budget}).
+\item \emph{Foundations and residuals.}
+Geometric Etherington is preserved; SALT3 colour absorbs the global
+Cardelli-like piece of $\mathcal{T}$ while the paired Pantheon+
+$\Delta\mu$--$\Delta\lambda$ residual is the post-colour channel imprint;
+$\alpha=1$ (propagator) and $\alpha_{\rm obs}\simeq 2$ (NFW two-point
+response; Appendix~\ref{app:twopoint}) are reconciled; BBN and the
+$\theta_{\ast}$ lock protect the early Universe
+(Sec.~\ref{sec:foundations}).
+\item \emph{Joint diagnostic.}
+Phase~D Cobaya keeps $H_{0}^{\star}\sim 68$ on Planck while
+$H_{0}^{\rm local\,eff}\sim 73$ overlaps SH0ES at $0.05\sigma$, turning
+the empirical $\sim 3.1\sigma$ clash into a quantified channel split
+instead of a forced intermediate $H_{0}$
+(Sec.~\ref{sec:phase_d}).
+\end{enumerate}
+
+\paragraph{What this is not.}
+The note does not replace official SH0ES or Planck pipelines, does not
+claim a cosmology-level Bayes factor, and does not relocate the sound
+horizon in the manner of early-dark-energy proposals
+\cite{Poulin2019,KnoxMillea2020}.
+Ontology of $P_{\rm vac}$ remains optional: the cascade, forecasts, and
+Phase~D diagnostic survive without it.
+
+\paragraph{How it is killed or confirmed.}
+Null suites and explicit falsifiers (Sec.~\ref{sec:claims}), together with
+exclusive Roman/Euclid/JWST band differentials that achromatic
+$\Lambda$CDM does not share (Sec.~\ref{sec:predictions}), make the
+proposal experimentally exposed.
+Independent scrutiny of the lensing bottleneck and forthcoming
+null-band tests decide whether the channel reading stands; the present
+deposit supplies the frozen template, controls, forecasts, MCMC
+diagnostic, and source package for that scrutiny~\cite{cromatic2zenodo}.
 
 \section*{Acknowledgments}
-This resolution note rests on the documented chromatic-coherence anomaly
-analysis and on the GRAVEDAD3 vacuum-response test bank for frozen
-closure numerics, CMB split controls, and host/Pantheon+ scripts.
-Both companions are cited as the evidentiary record that makes the
-resolution auditable.
+This note rests on the documented chromatic-coherence anomaly analysis
+and on the frozen scripts and Zenodo package of this
+deposit~\cite{cromatic2zenodo}.
+Public Pantheon+ and lens catalogs suffice to audit the cascade.
+
+%----------------------------------------------------------------------
+\appendix
+
+\section{Two-point integral: from $\alpha=1$ to $\alpha_{\rm obs}\simeq 2$}
+\label{app:twopoint}
+
+This appendix expands Eq.~\eqref{eq:PiO} of
+Sec.~\ref{sec:alpha_reconcile}: the line-of-sight two-point integral
+that converts the microscopic propagator index $\alpha=1$ into the
+macroscopic lensing response $\alpha_{\rm obs}\simeq 2$ on NFW
+geometries.
+
+\subsection{Born phase and refractive coupling}
+Start from the first-order Born phase
+Eq.~\eqref{eq:Dphi_Born} and the linear coupling
+Eq.~\eqref{eq:dn_delta},
+\begin{equation}
+\label{eq:app_dphi}
+\Delta\phi(\lambda;\hat{\mathbf{n}})
+=
+k(\lambda)\chi(\lambda)
+\int_{0}^{L}\!dl\,
+\delta_{\rm m}\bigl(\mathbf{x}(l)\bigr),
+\qquad
+k=\frac{2\pi}{\lambda},
+\quad
+\chi\propto\lambda^{2}.
+\end{equation}
+The combination that multiplies the density contrast is therefore
+\begin{equation}
+\label{eq:app_kx}
+k(\lambda)\chi(\lambda)
+\propto
+\lambda^{-1}\cdot\lambda^{2}
+=
+\lambda,
+\end{equation}
+which is precisely the propagator scaling $\Delta\phi\propto\lambda$
+that freezes $\alpha=1$ in Eq.~\eqref{eq:alpha_prop}.
+No NFW structure has entered yet: Eq.~\eqref{eq:app_kx} is local and
+microphysical.
+
+\subsection{Variance as a two-point LOS integral}
+The lensing diagnostic is not sensitive to a single coherent phase but
+to the \emph{organization / coherence-loss} operator built from the
+phase variance along structured paths.
+Expanding the square and taking the ensemble average over the matter
+field gives
+\begin{align}
+\label{eq:app_Pi_expand}
+\Pi_{\mathcal{O}}(\lambda)
+&\propto
+\big\langle[\Delta\phi]^{2}\big\rangle
+=
+\bigl[k\chi\bigr]^{2}
+\int_{0}^{L}\!dl_1
+\int_{0}^{L}\!dl_2\,
+\big\langle
+\delta_{\rm m}(\mathbf{x}(l_1))\,
+\delta_{\rm m}(\mathbf{x}(l_2))
+\big\rangle
+\nonumber\\
+&=
+\bigl[k\chi\bigr]^{2}
+\int_{0}^{L}\!dl_1
+\int_{0}^{L}\!dl_2\,
+\xi_{\rm m}\bigl(|\mathbf{x}(l_1)-\mathbf{x}(l_2)|\bigr),
+\end{align}
+which is Eq.~\eqref{eq:PiO}.
+Define the purely geometric kernel
+\begin{equation}
+\label{eq:app_I}
+\mathcal{I}[L;\xi_{\rm m}]
+\equiv
+\int_{0}^{L}\!dl_1
+\int_{0}^{L}\!dl_2\,
+\xi_{\rm m}\bigl(|\mathbf{x}(l_1)-\mathbf{x}(l_2)|\bigr).
+\end{equation}
+At leading order in a fixed lens geometry (fixed redshift, impact
+parameter, and halo mass), $\mathcal{I}$ carries \emph{no} explicit
+$\lambda$ dependence: wavelength enters only through the prefactor
+$[k\chi]^{2}$.
+
+\subsection{NFW halo projection}
+For a single lens-galaxy halo take the NFW density
+Eq.~\eqref{eq:nfw} and the corresponding three-dimensional correlation
+along the ray,
+\begin{equation}
+\label{eq:app_xi_nfw}
+\xi_{\rm m}^{(\rm NFW)}(r)
+=
+\frac{
+\big\langle
+\bigl[\rho_{\rm NFW}(|\mathbf{x}|)-\bar\rho\bigr]
+\bigl[\rho_{\rm NFW}(|\mathbf{x}'|)-\bar\rho\bigr]
+\big\rangle
+}{\bar\rho^{2}},
+\qquad
+r=|\mathbf{x}-\mathbf{x}'|.
+\end{equation}
+Changing variables to the mean LOS coordinate
+$\ell=(l_1+l_2)/2$ and the separation $u=l_1-l_2$, and restricting to
+the halo scale radius $r_{s}$ (impact parameter $b\sim{\cal O}(r_{s})$),
+the double integral collapses to a dimensionless geometric factor
+\begin{equation}
+\label{eq:app_I_nfw}
+\mathcal{I}_{\rm NFW}(b,c_{\rm vir},M_{\rm vir})
+=
+r_{s}^{2}
+\iint\!d\hat\ell\,d\hat u\,
+\xi_{\rm m}^{(\rm NFW)}\!\bigl(r(\hat\ell,\hat u;b)\bigr),
+\end{equation}
+with $c_{\rm vir}=r_{\rm vir}/r_{s}$ the usual concentration.
+An analogous construction holds for filamentary / LSS contributions with
+$\xi_{\rm m}$ the Peebles correlation function~\cite{Peebles1980};
+only the numerical value of $\mathcal{I}$ changes, not its
+$\lambda$-independence at this order.
+
+\subsection{Factorization and the macroscopic index}
+Collecting Eq.~\eqref{eq:app_kx}--\eqref{eq:app_I_nfw},
+\begin{equation}
+\label{eq:app_factor}
+\boxed{
+\Pi_{\mathcal{O}}(\lambda)
+=
+C_{0}\,
+\bigl[k(\lambda)\chi(\lambda)\bigr]^{2}\,
+\mathcal{I}_{\rm NFW}
+\propto
+\lambda^{2}\,
+\mathcal{I}_{\rm NFW}
+},
+\end{equation}
+for a geometry-dependent but wavelength-blind constant $C_{0}$.
+If the directional-coherence estimator scales as
+$C_{\rm dir}(\lambda)\propto\Pi_{\mathcal{O}}(\lambda)$ on the lens
+sample, one obtains
+\begin{equation}
+\label{eq:app_alpha_obs}
+C_{\rm dir}(\lambda)
+\propto
+\lambda^{\alpha_{\rm obs}},
+\qquad
+\alpha_{\rm obs}\simeq 2,
+\end{equation}
+in agreement with the measured lensing index, while the SN/ladder
+propagator in Eq.~\eqref{eq:alpha_prop} retains $\alpha=1$.
+The two indices are therefore not in tension: they are the first and
+second moments of the same Born phase on different path ensembles
+(smooth ladder vs.\ NFW-structured lenses).
+
+\paragraph{Regime of validity.}
+Equation~\eqref{eq:app_factor} assumes (i)~Born (single-scattering)
+propagation, (ii)~linear $\delta n_{\rm eff}\propto\delta_{\rm m}$,
+(iii)~a $\lambda$-independent geometric kernel $\mathcal{I}$ at the
+halo scale, and (iv)~that $C_{\rm dir}$ tracks $\Pi_{\mathcal{O}}$.
+Higher-order multiple scattering, strongly chromatic PSF leakage, or
+an explicitly $\lambda$-dependent selection inside the lens aperture
+would renormalize the effective index; those systematics are precisely
+the null class already targeted by the PSF/dust audits of the
+chromatic-coherence analysis.
+The appendix does not claim a first-principles prediction of the
+amplitude $R\sim 60$; it only isolates the \emph{spectral index}
+promotion $1\to 2$ under NFW two-point geometry.
 
 \begin{thebibliography}{99}
 
@@ -1070,8 +1986,9 @@ S.~Alam et al.\ (eBOSS Collaboration),
 Phys.\ Rev.\ D \textbf{103}, 083533 (2021).
 
 \bibitem{DESI2024}
-DESI Collaboration,
-arXiv:2404.03002 (2024).
+DESI Collaboration (A.~G.~Adame et al.),
+JCAP \textbf{02}, 021 (2025);
+arXiv:2404.03002.
 
 % --- Strong lensing / JWST / ALMA ---
 \bibitem{Schneider1992}

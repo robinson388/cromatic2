@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-07-21T10:21:52Z",
+  "pantheon_dat": "/mnt/c/Users/robin/Downloads/gravedad3c/reproducibility/data/Pantheon_plus_SH0ES.dat",
+  "seed": 42,
+  "n_boot": 2000,
+  "n_perm": 2000,
+  "baseline": {
+    "n_pairs": 133,
+    "n_sn": 87,
+    "spearman_rho": 0.18002901094484722,
+    "spearman_p": 0.03811912445595333,
+    "permutation_p": 0.03248375812093953
+  },
+  "cluster_bootstrap": {
+    "rho": {
+      "median": 0.17602397677659892,
+      "p16": 0.06195428264732843,
+      "p84": 0.2764880844269799,
+      "mean": 0.16957201853502257,
+      "std": 0.10916372411846169,
+      "n": 2000
+    },
+    "spearman_p": {
+      "median": 0.041816734131305794,
+      "p16": 0.0010804115082237572,
+      "p84": 0.4334780890480951,
+      "mean": 0.17535726100790527,
+      "std": 0.25256501740851744,
+      "n": 2000
+    },
+    "n_pairs": {
+      "median": 133.0,
+      "p16": 125.0,
+      "p84": 141.0,
+      "mean": 133.1615,
+      "std": 8.230456715760067,
+      "n": 2000
+    },
+    "fraction_p_lt_0_05": 0.518,
+    "fraction_rho_positive": 0.929
+  },
+  "leave_one_cid_out": {
+    "n_jack": 87,
+    "rho": {
+      "median": 0.18068300767631673,
+      "p16": 0.17170202239775234,
+      "p84": 0.1907671395304519,
+      "mean": 0.17994939170890825,
+      "std": 0.012078300536589771,
+      "n": 87
+    },
+    "spearman_p": {
+      "median": 0.03814983078774084,
+      "p16": 0.029090913123153803,
+      "p84": 0.04929729305277456,
+      "mean": 0.04157743436379619,
+      "std": 0.018580439933183077,
+      "n": 87
+    },
+    "fraction_rho_positive": 1.0
+  },
+  "note": "Cluster bootstrap resamples SN CIDs with replacement; jackknife drops one CID at a time. Selection-function MC of official SH0ES/Planck pipelines is out of scope here."
+}

@@ -1,0 +1,24 @@
+# Phase C smoke test — NO CAMB/Planck required.
+# From repo root:
+#   cobaya-run reproducibility/bayesian/cobaya_lcdm_baseline.yaml
+#
+# External likes: import_module('ext_likes') with pythonpath = this folder.
+
+likelihood:
+  H0_gaussian: "import_module('ext_likes').logp_H0_gaussian"
+
+params:
+  H0:
+    prior: {min: 60, max: 80}
+    ref: 67.4
+    proposal: 0.2
+    latex: H_0
+
+sampler:
+  mcmc:
+    Rminus1_stop: 0.1
+    max_samples: 2000
+    burn_in: 50
+
+output: reproducibility/bayesian/chains/lcdm_baseline
+pythonpath: reproducibility/bayesian

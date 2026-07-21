@@ -11,3 +11,12 @@ __pycache__/
 _all.txt
 _lastpages.txt
 _mid.txt
+.venv/
+SUBMISSION_BUILD/
+reproducibility/bayesian/packages/
+reproducibility/bayesian/chains/
+reproducibility/bayesian/__pycache__/
+reproducibility/bayesian/_phase_d_install_out.txt
+_gh_auth_*.txt
+_do_commit.sh
+=3.0

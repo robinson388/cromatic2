@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-07-21T11:55:28Z",
+  "phase": "A_paired_layer",
+  "pantheon_dat": "/mnt/c/Users/robin/Downloads/gravedad3c/reproducibility/data/Pantheon_plus_SH0ES.dat",
+  "n_pairs": 133,
+  "n_sn": 87,
+  "models": {
+    "M0": "\u0394\u03bc ~ N(0, \u03c3\u00b2)  [achromatic null within pairs]",
+    "M1": "\u0394\u03bc ~ N(s \u0394\u03bb, \u03c3\u00b2), s ~ Uniform[s_min,s_max]"
+  },
+  "prior": {
+    "s_min": -0.0005,
+    "s_max": 0.0005
+  },
+  "s_mle": 0.00015995180406538632,
+  "M0": {
+    "method": "analytic_gaussian",
+    "logZ": 2.009122908232026,
+    "logZerr": 0.0
+  },
+  "M1_analytic": {
+    "method": "analytic_flat_prior",
+    "logZ": 1.6210170755436222,
+    "logZerr": 0.0,
+    "s_hat": 0.00015995180406538632,
+    "s_sigma": 0.0002260802589912773,
+    "prior_mass_in_window": 0.931967494917276
+  },
+  "M1_nested": null,
+  "M1_used_for_B": "analytic_flat_prior",
+  "lnB10": -0.38810583268840393,
+  "lnB10_analytic": -0.38810583268840393,
+  "B10": 0.6783405488611344,
+  "jeffreys": "inconclusive_for_M0_null",
+  "prior_width_scan": [
+    {
+      "s_min": -0.0001,
+      "s_max": 0.0001,
+      "lnB10": -0.016334088740443065,
+      "jeffreys": "inconclusive_for_M0_null",
+      "s_hat": 0.00015995180406538632
+    },
+    {
+      "s_min": -0.0002,
+      "s_max": 0.0002,
+      "lnB10": -0.06567467373531155,
+      "jeffreys": "inconclusive_for_M0_null",
+      "s_hat": 0.00015995180406538632
+    },
+    {
+      "s_min": -0.0005,
+      "s_max": 0.0005,
+      "lnB10": -0.38810583268840393,
+      "jeffreys": "inconclusive_for_M0_null",
+      "s_hat": 0.00015995180406538632
+    },
+    {
+      "s_min": -0.001,
+      "s_max": 0.001,
+      "lnB10": -1.0108971389204031,
+      "jeffreys": "weak_for_M0_null",
+      "s_hat": 0.00015995180406538632
+    },
+    {
+      "s_min": -0.002,
+      "s_max": 0.002,
+      "lnB10": -1.7039428522053415,
+      "jeffreys": "weak_for_M0_null",
+      "s_hat": 0.00015995180406538632
+    }
+  ],
+  "note": "Phase A only: evidence on the paired Pantheon layer, not a full Planck+SH0ES cosmology Bayes factor. Negative lnB10 means Occam penalty for M1 under the stated prior; see prior_width_scan. See reproducibility/bayesian/README.md."
+}

@@ -1,0 +1,41 @@
+# Phase C chromatic smoke test — NO CAMB/Planck required.
+# From repo root (with PYTHONPATH=reproducibility/bayesian):
+#   export PYTHONPATH="$PWD/reproducibility/bayesian:$PYTHONPATH"
+#   cobaya-run reproducibility/bayesian/cobaya_chromatic_stub.yaml --force
+
+likelihood:
+  channel_bundle: "import_module('ext_likes').logp_channel_bundle"
+
+params:
+  H0:
+    prior: {min: 60, max: 80}
+    ref: 67.4
+    proposal: 0.2
+    latex: H_0^\star
+  beta_struct:
+    prior: {min: 0.5, max: 4.0}
+    ref: 1.74
+    proposal: 0.05
+    latex: \beta_{\mathrm{struct}}
+  beta_global:
+    prior: {min: 0.01, max: 0.3}
+    ref: 0.08
+    proposal: 0.01
+    latex: \beta_{\mathrm{global}}
+  B_max:
+    prior: {min: 0.02, max: 0.15}
+    ref: 0.0767
+    proposal: 0.005
+    latex: B_{\max}
+  dH0_roman_F062_F158:
+    derived: "lambda beta_struct, B_max, H0: H0*beta_struct*B_max*((1-__import__('math').exp(-1580/814.))-(1-__import__('math').exp(-620/814.)))"
+    latex: \Delta H_0^{\mathrm{Roman}}
+
+sampler:
+  mcmc:
+    Rminus1_stop: 0.1
+    max_samples: 3000
+    burn_in: 80
+
+output: reproducibility/bayesian/chains/chromatic_stub
+pythonpath: reproducibility/bayesian

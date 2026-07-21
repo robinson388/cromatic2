@@ -48,5 +48,3 @@ Build locally with the aliases above, or attach `cromatic2d.pdf` / `main.pdf` un
 
 - **This paper (canonical):** https://github.com/robinson388/cromatic2
 - **Companion chromatic lensing pipeline:** https://github.com/robinson388/chromatic-lensing-pipeline
-- **Companion vacuum-response atlas:** https://github.com/robinson388/vacuum-response-atlas
-- Frozen GRAVEDAD3 closure scripts also live under local `gravedad3c/reproducibility/` (see reproducibility section in `main.tex`).

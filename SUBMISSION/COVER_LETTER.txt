@@ -19,10 +19,12 @@ propagation, rather than as two incompatible expansion rates.
 
 The paper supplies:
 (1) a two-axis operational template with frozen closure numerics;
-(2) five physical foundations (Etherington/SALT3, covariant activation of
-    P_vac, α=1 vs α_obs≃2, BBN safety, θ* CMB split bridge);
+(2) five physical foundations (Etherington/SALT3, optional covariant
+    embedding of the transfer, α=1 vs α_obs≃2, BBN safety, θ* CMB split);
 (3) shield figures (JWST G(λ), Pantheon+ Δμ, CMB residuals, mechanism flow);
 (4) full reproducibility via GitHub and Zenodo.
+The cosmological closure does not require a new-particle ontology:
+removing the scalar embedding leaves the observational cascade intact.
 
 Data and code availability
 --------------------------
@@ -31,8 +33,6 @@ GitHub:      https://github.com/robinson388/cromatic2
 Release:     https://github.com/robinson388/cromatic2/releases/tag/v1.0
 Companion chromatic lensing:
              https://github.com/robinson388/chromatic-lensing-pipeline
-Companion vacuum-response atlas:
-             https://github.com/robinson388/vacuum-response-atlas
 
 Suggested article type: Letter / Article (cosmology / gravitation),
 depending on journal scope.

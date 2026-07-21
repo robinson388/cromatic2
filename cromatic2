@@ -61,7 +61,7 @@ echo "OK -> ${ROOT}/cromatic2.pdf"
 
 if [[ "$PUBLISH" == "1" ]]; then
   cp -f main.pdf "$OUT_PDF"
-  # Also publish short aliases outside the folder
+  # Also publish short aliases outside the folde
   cp -f main.pdf "$(dirname "$OUT_PDF")/cromatic2.pdf"
   echo ""
   echo "Publicado fuera de la carpeta:"

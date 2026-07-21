@@ -22,7 +22,6 @@ Creative Commons Attribution 4.0 International (CC-BY-4.0) — confirm on Zenodo
 ## Related identifiers
 - IsSupplementTo / IsIdenticalTo code: https://github.com/robinson388/cromatic2
 - References: https://github.com/robinson388/chromatic-lensing-pipeline
-- References: https://github.com/robinson388/vacuum-response-atlas
 - HasVersion GitHub Release: https://github.com/robinson388/cromatic2/releases/tag/v1.0
 
 ## Communities
